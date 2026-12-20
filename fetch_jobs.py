@@ -7,7 +7,7 @@ NOW = datetime.now(timezone.utc)
 COMPANIES = json.load(open(os.path.join(os.path.dirname(__file__), "companies.json")))
 INDIA = re.compile(r"india|bengaluru|bangalore|hyderabad|chennai|pune|mumbai|delhi|gurgaon|gurugram|noida|kolkata|ahmedabad|kochi|coimbatore|jaipur|vizag|visakhapatnam|tirupati|vijayawada|trivandrum|indore|chandigarh", re.I)
 SCAM = re.compile(r"backdoor|commission only|registration fee|pay to (apply|join)|investment required", re.I)  # common fake-job signs
-SENIOR = re.compile(r"\b(senior|sr\.?|lead|principal|staff|manager|head|director|architect|vp|chief)\b", re.I)
+SENIOR = re.compile(r"\b(senior|sr\.?|lead|principal|staff|manager|head|director|architect|vp|chief|consultant (physician|surgeon|paediatrician|orthopaedic)|surgeon|radiologist|gynaecologist|orthopaedics consultant)\b", re.I)
 FRESH_WORDS = re.compile(r"\b(fresher|freshers|entry[- ]level|graduate|trainee|intern|internship|campus|new grad)\b", re.I)
 JUNIOR_WORDS = re.compile(r"\b(junior|jr\.?|associate)\b", re.I)
 YEARS = re.compile(r"(\d{1,2})\s*(?:\+|-|–|to)?\s*(\d{1,2})?\s*\+?\s*(?:years?|yrs?)", re.I)
@@ -107,8 +107,8 @@ def main():
         if NOW - j["posted"] > timedelta(hours=WINDOW_H) or not (j.get("india") or INDIA.search(j["location"])):
             continue
         lv = level(j["title"], j["desc"])
-        if lv is None and j.get("hint") in ("fresher", "entry level", "graduate trainee") and not SENIOR.search(j["title"]):
-            lv = "fresher"  # Adzuna matched a fresher search term in the ad
+        if lv is None and j.get("hint") in ("fresher", "entry level", "graduate trainee") and FRESH_WORDS.search(j["desc"]):
+            lv = "fresher"  # Adzuna's snippet itself says fresher / entry level / trainee
         if SCAM.search(j["title"]) or SCAM.search(j["desc"][:3000]) or j["company"].strip().lower() in ("", "test", "testing", "demo"):
             continue
         key = (j["title"].lower().strip(), j["company"].lower().strip())
