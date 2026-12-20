@@ -1,6 +1,6 @@
 name: Refresh jobs
 on:
-  schedule: [{cron: "15 */3 * * *"}]  # every 3 hours
+  schedule: [{cron: "37 */3 * * *"}]  # every 3 hours; odd minute because GitHub delays or drops runs at busy times like :00 and :15
   workflow_dispatch:
 permissions: {contents: write}
 jobs:
