@@ -6,6 +6,7 @@ WINDOW_H = 72  # page defaults to 24 h; 3 days keeps it useful on slow days
 NOW = datetime.now(timezone.utc)
 COMPANIES = json.load(open(os.path.join(os.path.dirname(__file__), "companies.json")))
 INDIA = re.compile(r"india|bengaluru|bangalore|hyderabad|chennai|pune|mumbai|delhi|gurgaon|gurugram|noida|kolkata|ahmedabad|kochi|coimbatore|jaipur|vizag|visakhapatnam|tirupati|vijayawada|trivandrum|indore|chandigarh", re.I)
+SCAM = re.compile(r"backdoor|commission only|registration fee|pay to (apply|join)|investment required", re.I)  # common fake-job signs
 SENIOR = re.compile(r"\b(senior|sr\.?|lead|principal|staff|manager|head|director|architect|vp|chief)\b", re.I)
 FRESH_WORDS = re.compile(r"\b(fresher|freshers|entry[- ]level|graduate|trainee|intern|internship|campus|new grad)\b", re.I)
 JUNIOR_WORDS = re.compile(r"\b(junior|jr\.?|associate)\b", re.I)
@@ -15,22 +16,25 @@ ROLES = [  # order matters: the first match wins, so specific roles come before 
     ("DevOps / Cloud", r"devops|cloud|\bsre\b|site reliability|infrastructure|platform engineer|aws|azure|kubernetes"),
     ("Cybersecurity", r"security|cyber|soc analyst|penetration|\biam\b"),
     ("Data Science / AI-ML", r"data scien|machine learning|\bml\b|\bai\b|deep learning|\bnlp\b|computer vision|genai"),
-    ("Data Engineer", r"data engineer|etl|big data|spark"),
+    ("Data Engineer", r"data engineer|etl|big data|spark|\bdba\b|database"),
     ("Data Analyst", r"data analyst|analytics|\bbi\b|business intelligence|power bi|tableau|\bmis\b"),
     ("Mobile Developer", r"android|\bios\b|mobile|flutter|react native|kotlin|swift"),
     ("Frontend Developer", r"front ?end|ui developer|react|angular|vue|javascript|web developer"),
     ("Backend Developer", r"back ?end|\bapi\b|java\b|python|golang|\bgo\b|node|\.net|php|ruby"),
     ("Full Stack Developer", r"full ?stack|mern|mean stack"),
-    ("Software Developer", r"software|develop|programmer|\bsde\b|engineer|coder|\bit\b"),
-    ("UI/UX Design", r"design|\bui\b|\bux\b|graphic|visual"),
+    ("Design / Creative", r"design|\bui\b|\bux\b|graphic|visual|video edit|autocad|draughts|creator"),
     ("Product", r"product manager|product management|product owner|product analyst|\bapm\b"),
     ("Business Analyst", r"business analyst|\bba\b|consultant"),
-    ("Customer Support", r"support|customer|service desk|helpdesk|technical support|call cent|voice process|bpo"),
-    ("Sales", r"sales|business development|\bbde\b|account executive|inside sales|relationship"),
+    ("Customer Support", r"support|customer|service desk|helpdesk|technical support|call cent|voice process|bpo|tele ?call|telesales|cold call|client contact"),
+    ("Sales", r"(?<!force )\bsales\b|business development|\bbd[ae]\b|counsel+or|crm|e-?commerce|merchandis|account executive|inside sales|relationship"),
     ("Marketing", r"marketing|seo|content|social media|brand|growth"),
     ("HR / Recruitment", r"\bhr\b|human resource|recruit|talent acquisition|people"),
     ("Finance / Accounts", r"financ|account|audit|\bca\b|tax|payroll|credit|risk"),
-    ("Operations", r"operation|logistic|supply chain|procurement|admin|back office|coordinator"),
+    ("Operations", r"operation|logistic|supply chain|procurement|admin|back office|coordinator|warehouse|data entry|field executive|supervisor"),
+    ("Teaching / Education", r"teacher|\btgt\b|\bpgt\b|professor|lecturer|trainer|tutor|faculty"),
+    ("Healthcare", r"doctor|nurse|medical|pharma|clinical|\bbams\b|\bmbbs\b|hospital|radiolog|gynae|patholog|lab technician|cath lab|therap|dental"),
+    ("Software Developer", r"software|developer|programmer|\bsde\b|engineer|coder|salesforce|\bit\b"),
+    ("Business Analyst", r"analyst"),
 ]
 ROLE_NAMES = [name for name, _ in ROLES] + ["Other"]
 
@@ -105,6 +109,8 @@ def main():
         lv = level(j["title"], j["desc"])
         if lv is None and j.get("hint") in ("fresher", "entry level", "graduate trainee") and not SENIOR.search(j["title"]):
             lv = "fresher"  # Adzuna matched a fresher search term in the ad
+        if SCAM.search(j["title"]) or SCAM.search(j["desc"][:3000]):
+            continue
         key = (j["title"].lower().strip(), j["company"].lower().strip())
         if lv is None or key in seen:
             continue
@@ -127,6 +133,8 @@ if __name__ == "__main__":
         assert role("QA Tester") == "Testing / QA" and role("SDE 1") == "Software Developer"
         assert role("React Developer") == "Frontend Developer" and role("Android Engineer") == "Mobile Developer"
         assert role("Data Analyst") == "Data Analyst" and role("Talent Acquisition Intern") == "HR / Recruitment"
+        assert role("Business Development Executive") == "Sales" and role("TGT English teacher") == "Teaching / Education"
+        assert role("Edtech BDA (UPTO 6.5LPA)") == "Sales" and role("Radiologist") == "Healthcare" and SCAM.search("Backdoor&Fresher")
         assert role("Full Stack Developer") == "Full Stack Developer" and role("Inside Sales Associate") == "Sales"
         print("ok")
     else:
