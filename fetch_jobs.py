@@ -36,7 +36,7 @@ ROLES = [  # order matters: the first match wins, so specific roles come before 
     ("Software Developer", r"software|developer|programmer|\bsde\b|engineer|coder|salesforce|\bit\b"),
     ("Business Analyst", r"analyst"),
 ]
-ROLE_NAMES = [name for name, _ in ROLES] + ["Other"]
+ROLE_NAMES = sorted({name for name, _ in ROLES}) + ["Other"]
 
 def level(title, desc):
     """Return 'fresher', '1-3' or None (skip)."""
