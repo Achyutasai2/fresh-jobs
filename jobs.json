@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T12:20:44.299580+00:00",
+ "updated": "2026-12-20T16:30:48.999761+00:00",
  "roles": [
   "Backend Developer",
   "Business Analyst",
@@ -26,6 +26,60 @@
   "Other"
  ],
  "jobs": [
+  {
+   "title": "Photographer/Videographer Intern",
+   "company": "AIHP",
+   "location": "India",
+   "level": "fresher",
+   "role": "Other",
+   "posted": "2026-12-20T18:52:34+00:00",
+   "url": "https://www.adzuna.in/details/6012385999?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Sales Executive - Freshers - Bangalore",
+   "company": "Hello Mentor Private Limited",
+   "location": "Bangalore, Karnataka",
+   "level": "fresher",
+   "role": "Sales",
+   "posted": "2026-12-20T18:52:33+00:00",
+   "url": "https://www.adzuna.in/details/6012385893?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Back Office Executives Job .",
+   "company": "Job Resource Point",
+   "location": "Bankura, West Bengal",
+   "level": "fresher",
+   "role": "Operations",
+   "posted": "2026-12-20T18:52:33+00:00",
+   "url": "https://www.adzuna.in/details/6012385950?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "business development executive",
+   "company": "AcceleratorX",
+   "location": "Bangalore, Karnataka",
+   "level": "1-3",
+   "role": "Sales",
+   "posted": "2026-12-20T18:52:32+00:00",
+   "url": "https://www.adzuna.in/details/6012385833?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Client Servicing Executive",
+   "company": "Zigsaw",
+   "location": "Mumbai, Maharashtra",
+   "level": "fresher",
+   "role": "Other",
+   "posted": "2026-12-20T18:25:26+00:00",
+   "url": "https://www.adzuna.in/details/6012337345?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "IT Helpdesk Executive",
+   "company": "XL Dynamics India Pvt. Ltd.",
+   "location": "Navi Mumbai, Maharashtra",
+   "level": "1-3",
+   "role": "Customer Support",
+   "posted": "2026-12-20T18:25:26+00:00",
+   "url": "https://www.adzuna.in/details/6012337435?utm_medium=api&utm_source=da69fc04"
+  },
   {
    "title": "Warehouse Executive/Incharge",
    "company": "Happiest Resume",
@@ -153,15 +207,6 @@
    "url": "https://www.adzuna.in/details/6011849151?utm_medium=api&utm_source=da69fc04"
   },
   {
-   "title": "Sales Consultant - Automobile",
-   "company": "Ezspace",
-   "location": "Bangalore, Karnataka",
-   "level": "1-3",
-   "role": "Mobile Developer",
-   "posted": "2026-12-20T09:50:54+00:00",
-   "url": "https://www.adzuna.in/details/6011849150?utm_medium=api&utm_source=da69fc04"
-  },
-  {
    "title": "System Test Engineer Manual Tester / Automation Tester",
    "company": "S2V Automation Pvt Ltd",
    "location": "Bangalore, Karnataka",
@@ -187,6 +232,15 @@
    "role": "Customer Support",
    "posted": "2026-12-20T09:50:54+00:00",
    "url": "https://www.adzuna.in/details/6011849115?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Sales Consultant - Automobile",
+   "company": "Ezspace",
+   "location": "Bangalore, Karnataka",
+   "level": "1-3",
+   "role": "Mobile Developer",
+   "posted": "2026-12-20T09:50:54+00:00",
+   "url": "https://www.adzuna.in/details/6011849150?utm_medium=api&utm_source=da69fc04"
   },
   {
    "title": "Business Development Executive",
@@ -466,15 +520,6 @@
    "role": "Software Developer",
    "posted": "2026-12-19T22:36:15+00:00",
    "url": "https://www.adzuna.in/details/6011423841?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "IND-Associate Analyst Supply Chain",
-   "company": "Lowe's Home Centers",
-   "location": "Bangalore, Karnataka",
-   "level": "1-3",
-   "role": "Operations",
-   "posted": "2026-12-19T22:34:24+00:00",
-   "url": "https://www.adzuna.in/details/6011422182?utm_medium=api&utm_source=da69fc04"
   },
   {
    "title": "Entry Level Careers - Intern - Specialist 3 - CS - G",
@@ -907,51 +952,6 @@
    "role": "Healthcare",
    "posted": "2026-12-19T09:47:55+00:00",
    "url": "https://www.adzuna.in/details/6010586497?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "AI and Process Automation Intern",
-   "company": "Technik Spirits MedTech Private Limited",
-   "location": "Ahmedabad, Gujarat",
-   "level": "fresher",
-   "role": "Data Science / AI-ML",
-   "posted": "2026-12-19T09:47:55+00:00",
-   "url": "https://www.adzuna.in/details/6010586469?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "IT Recruiter",
-   "company": "Umanist Staffing LLC",
-   "location": "Kanpur Nagar, Uttar Pradesh",
-   "level": "fresher",
-   "role": "HR / Recruitment",
-   "posted": "2026-12-19T09:47:55+00:00",
-   "url": "https://www.adzuna.in/details/6010586475?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "OT Assistant Eye Hospital",
-   "company": "Medico Hub",
-   "location": "Mumbai, Maharashtra",
-   "level": "fresher",
-   "role": "Healthcare",
-   "posted": "2026-12-19T09:47:54+00:00",
-   "url": "https://www.adzuna.in/details/6010586398?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Telecalling Executive",
-   "company": "Ezspace",
-   "location": "Bangalore, Karnataka",
-   "level": "fresher",
-   "role": "Customer Support",
-   "posted": "2026-12-19T09:47:54+00:00",
-   "url": "https://www.adzuna.in/details/6010586406?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Consultant Orthopaedic Surgeon",
-   "company": "Medico Hub",
-   "location": "Chhindwara, Madhya Pradesh",
-   "level": "fresher",
-   "role": "Business Analyst",
-   "posted": "2026-12-19T09:47:54+00:00",
-   "url": "https://www.adzuna.in/details/6010586436?utm_medium=api&utm_source=da69fc04"
   },
   {
    "title": "Inside Sales Associate - Apna - Work From Office",
