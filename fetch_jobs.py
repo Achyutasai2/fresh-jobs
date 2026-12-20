@@ -109,7 +109,7 @@ def main():
         lv = level(j["title"], j["desc"])
         if lv is None and j.get("hint") in ("fresher", "entry level", "graduate trainee") and not SENIOR.search(j["title"]):
             lv = "fresher"  # Adzuna matched a fresher search term in the ad
-        if SCAM.search(j["title"]) or SCAM.search(j["desc"][:3000]):
+        if SCAM.search(j["title"]) or SCAM.search(j["desc"][:3000]) or j["company"].strip().lower() in ("", "test", "testing", "demo"):
             continue
         key = (j["title"].lower().strip(), j["company"].lower().strip())
         if lv is None or key in seen:
