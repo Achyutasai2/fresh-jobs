@@ -1,0 +1,115 @@
+{
+ "_note": "Public job boards companies publish for sharing; all checked 2026-12-20 to have India jobs. Broken ones are logged and skipped.",
+ "greenhouse": [
+  {
+   "slug": "databricks",
+   "name": "Databricks"
+  },
+  {
+   "slug": "stripe",
+   "name": "Stripe"
+  },
+  {
+   "slug": "rubrik",
+   "name": "Rubrik"
+  },
+  {
+   "slug": "druva",
+   "name": "Druva"
+  },
+  {
+   "slug": "hackerrank",
+   "name": "HackerRank"
+  },
+  {
+   "slug": "groww",
+   "name": "Groww"
+  },
+  {
+   "slug": "okta",
+   "name": "Okta"
+  },
+  {
+   "slug": "mongodb",
+   "name": "MongoDB"
+  },
+  {
+   "slug": "zscaler",
+   "name": "Zscaler"
+  },
+  {
+   "slug": "zetaglobal",
+   "name": "Zeta Global"
+  },
+  {
+   "slug": "highradius",
+   "name": "HighRadius"
+  },
+  {
+   "slug": "inmobi",
+   "name": "InMobi"
+  },
+  {
+   "slug": "razorpaysoftwareprivatelimited",
+   "name": "Razorpay"
+  },
+  {
+   "slug": "gitlab",
+   "name": "GitLab"
+  },
+  {
+   "slug": "toast",
+   "name": "Toast"
+  },
+  {
+   "slug": "twilio",
+   "name": "Twilio"
+  },
+  {
+   "slug": "elastic",
+   "name": "Elastic"
+  },
+  {
+   "slug": "datadog",
+   "name": "Datadog"
+  },
+  {
+   "slug": "airbnb",
+   "name": "Airbnb"
+  },
+  {
+   "slug": "coinbase",
+   "name": "Coinbase"
+  },
+  {
+   "slug": "samsara",
+   "name": "Samsara"
+  },
+  {
+   "slug": "figma",
+   "name": "Figma"
+  }
+ ],
+ "lever": [
+  {
+   "slug": "paytm",
+   "name": "Paytm"
+  },
+  {
+   "slug": "meesho",
+   "name": "Meesho"
+  },
+  {
+   "slug": "zeta",
+   "name": "Zeta"
+  },
+  {
+   "slug": "cred",
+   "name": "CRED"
+  },
+  {
+   "slug": "mindtickle",
+   "name": "Mindtickle"
+  }
+ ]
+}

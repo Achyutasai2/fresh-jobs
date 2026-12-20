@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fresh Jobs: posted in the last 24 hours | AI Cults</title>
+<meta name="description" content="Fresher and 1-3 year jobs in India, posted in the last 24 hours. Apply early on the official page.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#16181d;--muted:#5d6470;--line:#e3e6eb;--bg:#f4f6f8;--card:#fff;--blue:#3366E8;--orange:#D97757;--green:#1f8a4c}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+header{background:var(--ink);color:#fff;padding:28px 18px 22px}
+.wrap{max-width:860px;margin:0 auto}
+h1{font-size:clamp(26px,6vw,38px);font-weight:800;margin:0 0 6px;letter-spacing:-.02em}
+h1 em{font-family:Georgia,serif;font-weight:400;color:#8fb0ff}
+header p{margin:0;color:#c3c8d0;font-size:15px}
+.brand{font-size:12px;font-weight:600;letter-spacing:.12em;color:var(--orange);margin-bottom:10px}
+.tabs{display:flex;gap:8px;margin-top:18px}
+.tab{flex:1;border:1px solid #3a3f49;background:transparent;color:#fff;padding:12px;border-radius:12px;font:600 15px Inter,sans-serif;cursor:pointer}
+.tab[aria-pressed=true]{background:var(--blue);border-color:var(--blue)}
+.bar{position:sticky;top:0;z-index:2;background:var(--bg);padding:12px 18px;border-bottom:1px solid var(--line)}
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line);background:#fff;padding:8px 12px;border-radius:999px;font:500 14px Inter,sans-serif;cursor:pointer;color:var(--ink)}
+.chip[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+select,input{border:1px solid var(--line);background:#fff;padding:8px 10px;border-radius:10px;font:14px Inter,sans-serif;color:var(--ink);min-width:0}
+input{flex:1 1 160px}
+main{padding:14px 18px 40px}
+.meta{color:var(--muted);font-size:13px;margin:4px 0 12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:10px;display:flex;gap:14px;align-items:center}
+.card .info{flex:1;min-width:0}
+.card h2{font-size:16px;margin:0 0 4px;font-weight:600;line-height:1.3}
+.card .co{font-size:14px;color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.tag{font-size:12px;background:var(--bg);border-radius:6px;padding:3px 8px;color:var(--muted)}
+.tag.new{background:#e6f4ec;color:var(--green);font-weight:600}
+.apply{background:var(--blue);color:#fff;text-decoration:none;padding:10px 16px;border-radius:10px;font-weight:600;font-size:14px;white-space:nowrap}
+.apply:focus-visible,.chip:focus-visible,.tab:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.empty{text-align:center;color:var(--muted);padding:40px 10px}
+footer{text-align:center;font-size:13px;color:var(--muted);padding:0 18px 30px}
+footer b{color:var(--ink)}
+@media(max-width:520px){.card{flex-direction:column;align-items:stretch}.apply{text-align:center}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="brand">@AI_CULTS</div>
+  <h1>Fresh jobs, <em>posted today</em></h1>
+  <p>Fresher and 1–3 year jobs in India from the last 24 hours (up to 3 days). Apply early, on the official page.</p>
+  <div class="tabs" role="group" aria-label="Experience">
+    <button class="tab" data-level="fresher" aria-pressed="true">Freshers</button>
+    <button class="tab" data-level="1-3" aria-pressed="false">1–3 years</button>
+  </div>
+</div></header>
+<div class="bar"><div class="wrap filters">
+  <span role="group" aria-label="Posted within" style="display:contents">
+    <button class="chip" data-hours="6" aria-pressed="false">6 h</button>
+    <button class="chip" data-hours="12" aria-pressed="false">12 h</button>
+    <button class="chip" data-hours="24" aria-pressed="true">24 h</button>
+    <button class="chip" data-hours="72" aria-pressed="false">3 days</button>
+  </span>
+  <select id="city" aria-label="City"><option value="">All cities</option></select>
+  <select id="role" aria-label="Role"><option value="">All roles</option></select>
+  <input id="q" type="search" placeholder="Search title or company" aria-label="Search">
+</div></div>
+<main class="wrap">
+  <div class="meta" id="meta" aria-live="polite">Loading jobs…</div>
+  <div id="list"></div>
+</main>
+<footer class="wrap">Every job links to the company's official page. <b>Never pay anyone to apply.</b><br>Made with care by @ai_cults<br><a href="https://www.adzuna.in" target="_blank" rel="noopener" style="display:inline-block;margin-top:12px;min-width:116px;min-height:23px;padding:4px 10px;border:1px solid var(--line);border-radius:6px;color:var(--ink);text-decoration:none;font-weight:600">Jobs by Adzuna</a></footer>
+<script>
+const state={level:"fresher",hours:24,city:"",role:"",q:""};
+const CITIES=["Bengaluru|Bangalore","Hyderabad","Chennai","Pune","Mumbai","Delhi|Gurgaon|Gurugram|Noida","Kolkata","Ahmedabad","Remote"];
+const $=s=>document.querySelector(s);
+let jobs=[];
+function ago(t){const h=(Date.now()-new Date(t))/36e5;return h<1?`${Math.max(1,Math.round(h*60))} min ago`:h<48?`${Math.round(h)} h ago`:`${Math.round(h/24)} days ago`}
+function cityOf(loc){const c=CITIES.find(c=>new RegExp(c,"i").test(loc));return c?c.split("|")[0]:""}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function render(){
+  const q=state.q.toLowerCase(), cut=Date.now()-state.hours*36e5;
+  const list=jobs.filter(j=>j.level===state.level&&new Date(j.posted)>=cut&&(!state.city||cityOf(j.location)===state.city)&&(!state.role||j.role===state.role)&&(!q||(j.title+" "+j.company).toLowerCase().includes(q)));
+  $("#list").innerHTML=list.length?list.map(j=>`<article class="card"><div class="info">
+    <h2>${esc(j.title)}</h2><div class="co">${esc(j.company)} · ${esc(j.location)}</div>
+    <div class="tags">${(Date.now()-new Date(j.posted))<6*36e5?'<span class="tag new">New</span>':''}<span class="tag">${ago(j.posted)}</span><span class="tag">${j.level==="fresher"?"Fresher":"1–3 yrs"}</span><span class="tag">${esc(j.role)}</span></div>
+    </div><a class="apply" href="${esc(j.url)}" target="_blank" rel="noopener">Apply ↗</a></article>`).join("")
+    :`<div class="empty">No jobs match these filters right now. Try 3 days or all cities. New jobs arrive every 3 hours.</div>`;
+  $("#meta").textContent=`${list.length} job${list.length===1?"":"s"} · updated ${window.updated?ago(window.updated):""}`;
+}
+function press(sel,el){document.querySelectorAll(sel).forEach(b=>b.setAttribute("aria-pressed",b===el))}
+document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{state.level=b.dataset.level;press(".tab",b);render()});
+document.querySelectorAll(".chip").forEach(b=>b.onclick=()=>{state.hours=+b.dataset.hours;press(".chip",b);render()});
+["city","role"].forEach(id=>$("#"+id).onchange=e=>{state[id]=e.target.value;render()});
+$("#q").oninput=e=>{state.q=e.target.value;render()};
+fetch("jobs.json?"+Date.now()).then(r=>r.json()).then(d=>{
+  jobs=d.jobs;window.updated=d.updated;
+  CITIES.map(c=>c.split("|")[0]).forEach(c=>$("#city").add(new Option(c,c)));
+  [...new Set(jobs.map(j=>j.role))].sort().forEach(r=>$("#role").add(new Option(r,r)));
+  render();
+}).catch(()=>$("#meta").textContent="Couldn't load jobs. Please refresh.");
+</script>
+</body>
+</html>
