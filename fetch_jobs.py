@@ -1,5 +1,5 @@
 """Fetch fresher and 1-3 year jobs in India posted in the last 24 h into jobs.json."""
-import html, json, os, re, sys, urllib.parse, urllib.request
+import html, json, os, re, sys, urllib.error, urllib.parse, urllib.request
 from datetime import datetime, timezone, timedelta
 
 WINDOW_H = 72  # page defaults to 24 h; 3 days keeps it useful on slow days
@@ -10,12 +10,29 @@ SENIOR = re.compile(r"\b(senior|sr\.?|lead|principal|staff|manager|head|director
 FRESH_WORDS = re.compile(r"\b(fresher|freshers|entry[- ]level|graduate|trainee|intern|internship|campus|new grad)\b", re.I)
 JUNIOR_WORDS = re.compile(r"\b(junior|jr\.?|associate)\b", re.I)
 YEARS = re.compile(r"(\d{1,2})\s*(?:\+|-|–|to)?\s*(\d{1,2})?\s*\+?\s*(?:years?|yrs?)", re.I)
-ROLES = [("Developer", r"develop|engineer|programmer|software|sde|frontend|backend|full ?stack|android|ios|java|python|react"),
-         ("Data / AI", r"data|analyst|analytics|machine learning|\bml\b|\bai\b|scientist"),
-         ("Testing / QA", r"\bqa\b|test|quality"),
-         ("Design", r"design|ui|ux"),
-         ("Support", r"support|customer|service desk|helpdesk|operations"),
-         ("Sales / Marketing", r"sales|marketing|business development|growth|seo|content")]
+ROLES = [  # order matters: the first match wins, so specific roles come before general ones
+    ("Testing / QA", r"\bqa\b|test|quality assurance|sdet"),
+    ("DevOps / Cloud", r"devops|cloud|\bsre\b|site reliability|infrastructure|platform engineer|aws|azure|kubernetes"),
+    ("Cybersecurity", r"security|cyber|soc analyst|penetration|\biam\b"),
+    ("Data Science / AI-ML", r"data scien|machine learning|\bml\b|\bai\b|deep learning|\bnlp\b|computer vision|genai"),
+    ("Data Engineer", r"data engineer|etl|big data|spark"),
+    ("Data Analyst", r"data analyst|analytics|\bbi\b|business intelligence|power bi|tableau|\bmis\b"),
+    ("Mobile Developer", r"android|\bios\b|mobile|flutter|react native|kotlin|swift"),
+    ("Frontend Developer", r"front ?end|ui developer|react|angular|vue|javascript|web developer"),
+    ("Backend Developer", r"back ?end|\bapi\b|java\b|python|golang|\bgo\b|node|\.net|php|ruby"),
+    ("Full Stack Developer", r"full ?stack|mern|mean stack"),
+    ("Software Developer", r"software|develop|programmer|\bsde\b|engineer|coder|\bit\b"),
+    ("UI/UX Design", r"design|\bui\b|\bux\b|graphic|visual"),
+    ("Product", r"product manager|product management|product owner|product analyst|\bapm\b"),
+    ("Business Analyst", r"business analyst|\bba\b|consultant"),
+    ("Customer Support", r"support|customer|service desk|helpdesk|technical support|call cent|voice process|bpo"),
+    ("Sales", r"sales|business development|\bbde\b|account executive|inside sales|relationship"),
+    ("Marketing", r"marketing|seo|content|social media|brand|growth"),
+    ("HR / Recruitment", r"\bhr\b|human resource|recruit|talent acquisition|people"),
+    ("Finance / Accounts", r"financ|account|audit|\bca\b|tax|payroll|credit|risk"),
+    ("Operations", r"operation|logistic|supply chain|procurement|admin|back office|coordinator"),
+]
+ROLE_NAMES = [name for name, _ in ROLES] + ["Other"]
 
 def level(title, desc):
     """Return 'fresher', '1-3' or None (skip)."""
@@ -62,7 +79,11 @@ def adzuna():
     for what in ["fresher", "entry level", "graduate trainee", "junior", "1 year experience"]:
         for page in (1, 2):
             q = urllib.parse.urlencode(dict(app_id=app_id, app_key=key, results_per_page=50, max_days_old=1, what=what, sort_by="date"))
-            for j in get(f"https://api.adzuna.com/v1/api/jobs/in/search/{page}?{q}").get("results", []):
+            try:
+                results = get(f"https://api.adzuna.com/v1/api/jobs/in/search/{page}?{q}").get("results", [])
+            except urllib.error.HTTPError as e:  # keep the other searches going; log Adzuna's reason
+                print(f"adzuna '{what}' p{page}: {e.code} {e.read()[:200]!r}", file=sys.stderr); continue
+            for j in results:
                 yield dict(title=clean(j["title"]), company=(j.get("company") or {}).get("display_name", ""),
                            location=(j.get("location") or {}).get("display_name", "India"), posted=iso(j["created"]),
                            url=j["redirect_url"], desc=clean(j.get("description")), india=True, hint=what)
@@ -91,7 +112,7 @@ def main():
         jobs.append(dict(title=j["title"].strip(), company=j["company"], location=j["location"], level=lv,
                          role=role(j["title"]), posted=j["posted"].isoformat(), url=j["url"]))
     jobs.sort(key=lambda j: j["posted"], reverse=True)
-    json.dump(dict(updated=NOW.isoformat(), jobs=jobs), open(os.path.join(os.path.dirname(__file__), "jobs.json"), "w"), indent=1)
+    json.dump(dict(updated=NOW.isoformat(), roles=ROLE_NAMES, jobs=jobs), open(os.path.join(os.path.dirname(__file__), "jobs.json"), "w"), indent=1)
     print(f"{len(jobs)} jobs saved")
 
 if __name__ == "__main__":
@@ -103,7 +124,10 @@ if __name__ == "__main__":
         assert level("Graduate Trainee", "") == "fresher"
         assert level("Junior Developer", "") == "1-3"
         assert level("Engineer", "great team") is None
-        assert role("QA Tester") == "Testing / QA" and role("SDE 1") == "Developer"
+        assert role("QA Tester") == "Testing / QA" and role("SDE 1") == "Software Developer"
+        assert role("React Developer") == "Frontend Developer" and role("Android Engineer") == "Mobile Developer"
+        assert role("Data Analyst") == "Data Analyst" and role("Talent Acquisition Intern") == "HR / Recruitment"
+        assert role("Full Stack Developer") == "Full Stack Developer" and role("Inside Sales Associate") == "Sales"
         print("ok")
     else:
         main()

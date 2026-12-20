@@ -95,7 +95,7 @@ $("#q").oninput=e=>{state.q=e.target.value;render()};
 fetch("jobs.json?"+Date.now()).then(r=>r.json()).then(d=>{
   jobs=d.jobs;window.updated=d.updated;
   CITIES.map(c=>c.split("|")[0]).forEach(c=>$("#city").add(new Option(c,c)));
-  [...new Set(jobs.map(j=>j.role))].sort().forEach(r=>$("#role").add(new Option(r,r)));
+  (d.roles||[...new Set(jobs.map(j=>j.role))].sort()).forEach(r=>$("#role").add(new Option(r,r)));
   render();
 }).catch(()=>$("#meta").textContent="Couldn't load jobs. Please refresh.");
 </script>
