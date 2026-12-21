@@ -1,6 +1,6 @@
 name: Refresh jobs
 on:
-  schedule: [{cron: "37 */3 * * *"}]  # every 3 hours; odd minute because GitHub delays or drops runs at busy times like :00 and :15
+  schedule: [{cron: "37 */3 * * *"}, {cron: "7 * * * *"}]  # aim for every 3 h; GitHub often skips scheduled runs, so an hourly backup try keeps the list fresh
   workflow_dispatch:
 permissions: {contents: write}
 jobs:
