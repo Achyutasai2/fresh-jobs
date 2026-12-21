@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T06:00:24.511251+00:00",
+ "updated": "2026-12-21T06:14:57.843953+00:00",
  "roles": [
   "Backend Developer",
   "Business Analyst",
@@ -216,6 +216,15 @@
    "url": "https://www.adzuna.in/details/6012639973?utm_medium=api&utm_source=da69fc04"
   },
   {
+   "title": "Junior Associate AR",
+   "company": "Guidehouse",
+   "location": "India",
+   "level": "1-3",
+   "role": "Other",
+   "posted": "2026-12-20T22:42:55+00:00",
+   "url": "https://www.adzuna.in/details/6012638987?utm_medium=api&utm_source=da69fc04"
+  },
+  {
    "title": "Motion Graphic Designer",
    "company": "Rayana Events",
    "location": "India",
@@ -288,6 +297,42 @@
    "url": "https://www.adzuna.in/details/6012635326?utm_medium=api&utm_source=da69fc04"
   },
   {
+   "title": "Data Platform Engineer",
+   "company": "Accenture",
+   "location": "India",
+   "level": "1-3",
+   "role": "DevOps / Cloud",
+   "posted": "2026-12-20T22:38:49+00:00",
+   "url": "https://www.adzuna.in/details/6012634711?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Software Engineer",
+   "company": "Radware",
+   "location": "India",
+   "level": "1-3",
+   "role": "Software Developer",
+   "posted": "2026-12-20T22:38:23+00:00",
+   "url": "https://www.adzuna.in/details/6012634290?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Junior Engineer",
+   "company": "Toshbro Medicals",
+   "location": "Kolkata, West Bengal",
+   "level": "1-3",
+   "role": "Software Developer",
+   "posted": "2026-12-20T22:38:04+00:00",
+   "url": "https://www.adzuna.in/details/6012633844?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Assistant Manager-Banquets",
+   "company": "Marriott Hotels Resorts",
+   "location": "Ahmedabad, Gujarat",
+   "level": "fresher",
+   "role": "Other",
+   "posted": "2026-12-20T22:38:01+00:00",
+   "url": "https://www.adzuna.in/details/6012633779?utm_medium=api&utm_source=da69fc04"
+  },
+  {
    "title": "HR Coordinator",
    "company": "Quality HR India",
    "location": "Valsad, Gujarat",
@@ -342,6 +387,15 @@
    "url": "https://www.adzuna.in/details/6012630055?utm_medium=api&utm_source=da69fc04"
   },
   {
+   "title": "Record to Report Ops New Associate",
+   "company": "Accenture",
+   "location": "India",
+   "level": "fresher",
+   "role": "Other",
+   "posted": "2026-12-20T22:34:54+00:00",
+   "url": "https://www.adzuna.in/details/6012629928?utm_medium=api&utm_source=da69fc04"
+  },
+  {
    "title": "Supply Chain Intern",
    "company": "Armstrong Fluid Technology",
    "location": "India",
@@ -351,6 +405,33 @@
    "url": "https://www.adzuna.in/details/6012629833?utm_medium=api&utm_source=da69fc04"
   },
   {
+   "title": "SAP - ABAP - Associate",
+   "company": "PricewaterhouseCoopers",
+   "location": "India",
+   "level": "1-3",
+   "role": "Other",
+   "posted": "2026-12-20T22:29:54+00:00",
+   "url": "https://www.adzuna.in/details/6012621850?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Record to Report Ops Associate",
+   "company": "Accenture",
+   "location": "India",
+   "level": "1-3",
+   "role": "Other",
+   "posted": "2026-12-20T22:22:23+00:00",
+   "url": "https://www.adzuna.in/details/6012617147?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Opening for MNC Company - Mumbai",
+   "company": "Shhambhaawee Services",
+   "location": "Kolkata, West Bengal",
+   "level": "1-3",
+   "role": "Other",
+   "posted": "2026-12-20T22:22:13+00:00",
+   "url": "https://www.adzuna.in/details/6012617078?utm_medium=api&utm_source=da69fc04"
+  },
+  {
    "title": "Trainee Executive \u2013 Freshers - Human Resources (HR)",
    "company": "Harmony United Psychiatric Care",
    "location": "Hyderabad, Telangana",
@@ -358,6 +439,69 @@
    "role": "HR / Recruitment",
    "posted": "2026-12-20T22:19:56+00:00",
    "url": "https://www.adzuna.in/details/6012616262?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Assurance - Financial Markets - Valuation Process Analyst - Associate",
+   "company": "PricewaterhouseCoopers",
+   "location": "India",
+   "level": "1-3",
+   "role": "Finance / Accounts",
+   "posted": "2026-12-20T22:18:01+00:00",
+   "url": "https://www.adzuna.in/details/6012615711?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Collections Executive_Agri-Fin-Dealer Funding(DF) _0412__1045139_HRR",
+   "company": "Kotak Mahindra Bank",
+   "location": "Maharashtra, India",
+   "level": "fresher",
+   "role": "Other",
+   "posted": "2026-12-20T22:17:20+00:00",
+   "url": "https://www.adzuna.in/details/6012615505?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Commodity Technical Analyst",
+   "company": "Rayana Events",
+   "location": "India",
+   "level": "1-3",
+   "role": "Business Analyst",
+   "posted": "2026-12-20T22:16:07+00:00",
+   "url": "https://www.adzuna.in/details/6012613969?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Marketing Executive",
+   "company": "CloudThat",
+   "location": "Bangalore, Karnataka",
+   "level": "1-3",
+   "role": "Marketing",
+   "posted": "2026-12-20T22:13:36+00:00",
+   "url": "https://www.adzuna.in/details/6012610409?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "EPM - EPBCS - Associate",
+   "company": "PricewaterhouseCoopers",
+   "location": "India",
+   "level": "1-3",
+   "role": "Other",
+   "posted": "2026-12-20T22:12:23+00:00",
+   "url": "https://www.adzuna.in/details/6012608213?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Associate- TA Coordinator",
+   "company": "AI Accountant",
+   "location": "India",
+   "level": "1-3",
+   "role": "Operations",
+   "posted": "2026-12-20T21:35:27+00:00",
+   "url": "https://www.adzuna.in/details/6012510438?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "B2B Marketing Intern",
+   "company": "VRT Management Group",
+   "location": "Hyderabad, Telangana",
+   "level": "fresher",
+   "role": "Marketing",
+   "posted": "2026-12-20T18:52:35+00:00",
+   "url": "https://www.adzuna.in/details/6012386102?utm_medium=api&utm_source=da69fc04"
   },
   {
    "title": "Photographer/Videographer Intern",
@@ -396,6 +540,15 @@
    "url": "https://www.adzuna.in/details/6012385950?utm_medium=api&utm_source=da69fc04"
   },
   {
+   "title": "business development executive",
+   "company": "AcceleratorX",
+   "location": "Bangalore, Karnataka",
+   "level": "1-3",
+   "role": "Sales",
+   "posted": "2026-12-20T18:52:32+00:00",
+   "url": "https://www.adzuna.in/details/6012385833?utm_medium=api&utm_source=da69fc04"
+  },
+  {
    "title": "Client Servicing Executive",
    "company": "Zigsaw",
    "location": "Mumbai, Maharashtra",
@@ -403,6 +556,60 @@
    "role": "Other",
    "posted": "2026-12-20T18:25:26+00:00",
    "url": "https://www.adzuna.in/details/6012337345?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "IT Helpdesk Executive",
+   "company": "XL Dynamics India Pvt. Ltd.",
+   "location": "Navi Mumbai, Maharashtra",
+   "level": "1-3",
+   "role": "Customer Support",
+   "posted": "2026-12-20T18:25:26+00:00",
+   "url": "https://www.adzuna.in/details/6012337435?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Service Desk Analyst \u2013 Technical (US Voice)",
+   "company": "HTC Global Services",
+   "location": "Chennai, Tamil Nadu",
+   "level": "1-3",
+   "role": "Customer Support",
+   "posted": "2026-12-20T18:25:26+00:00",
+   "url": "https://www.adzuna.in/details/6012337351?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Warehouse Executive/Incharge",
+   "company": "Happiest Resume",
+   "location": "Kolkata, West Bengal",
+   "level": "1-3",
+   "role": "Operations",
+   "posted": "2026-12-20T12:54:19+00:00",
+   "url": "https://www.adzuna.in/details/6012048052?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Assistant Manager-Banquets",
+   "company": "Marriott",
+   "location": "Ahmedabad, Gujarat",
+   "level": "fresher",
+   "role": "Other",
+   "posted": "2026-12-20T12:51:54+00:00",
+   "url": "https://www.adzuna.in/details/6012047283?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Networking Managed Services Engineer (L1)",
+   "company": "NTT America, Inc.",
+   "location": "Mumbai, Maharashtra",
+   "level": "fresher",
+   "role": "Software Developer",
+   "posted": "2026-12-20T12:51:11+00:00",
+   "url": "https://www.adzuna.in/details/6012046878?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Customer Specialist",
+   "company": "Citigroup",
+   "location": "Chennai, Tamil Nadu",
+   "level": "fresher",
+   "role": "Customer Support",
+   "posted": "2026-12-20T12:50:23+00:00",
+   "url": "https://www.adzuna.in/details/6012044306?utm_medium=api&utm_source=da69fc04"
   },
   {
    "title": "E-commerce Executive Intern",
@@ -493,6 +700,15 @@
    "role": "Sales",
    "posted": "2026-12-20T03:05:38+00:00",
    "url": "https://www.adzuna.in/details/6011598497?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Associate - Customer Success",
+   "company": "iamneo - An NIIT Venture",
+   "location": "Coimbatore, Tamil Nadu",
+   "level": "fresher",
+   "role": "Customer Support",
+   "posted": "2026-12-20T01:43:55+00:00",
+   "url": "https://www.adzuna.in/details/6011588874?utm_medium=api&utm_source=da69fc04"
   },
   {
    "title": "Intern - Business Growth(Broking) - Paytm Money",
