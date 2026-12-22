@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:11:04.857899+00:00",
+ "updated": "2026-12-22T19:37:21.970409+00:00",
  "roles": [
   "Backend Developer",
   "Business Analyst",
@@ -26,6 +26,15 @@
   "Other"
  ],
  "jobs": [
+  {
+   "title": "Video & Photo Editor | AR Events | Chennai",
+   "company": "Praveza Consultancy",
+   "location": "Egmore Nungambakkam, Chennai",
+   "level": "1-3",
+   "role": "Other",
+   "posted": "2026-12-23T00:51:16+00:00",
+   "url": "https://www.adzuna.in/details/6017408794?utm_medium=api&utm_source=da69fc04"
+  },
   {
    "title": "Application Support Engineer",
    "company": "Accenture",
@@ -403,15 +412,6 @@
    "role": "Sales",
    "posted": "2026-12-22T18:55:25+00:00",
    "url": "https://www.adzuna.in/details/6017157055?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Accounts Receivable Executive",
-   "company": "Confidential",
-   "location": "Bangalore, Karnataka",
-   "level": "1-3",
-   "role": "Finance / Accounts",
-   "posted": "2026-12-22T18:34:51+00:00",
-   "url": "https://www.adzuna.in/details/6017138077?utm_medium=api&utm_source=da69fc04"
   },
   {
    "title": "MBA/BBA marketing Freshers - IT Sales Field Marketing",
