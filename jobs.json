@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T07:06:18.016183+00:00",
+ "updated": "2026-12-23T10:50:59.728630+00:00",
  "roles": [
   "Backend Developer",
   "Business Analyst",
@@ -26,6 +26,105 @@
   "Other"
  ],
  "jobs": [
+  {
+   "title": "SingleView Administrator",
+   "company": "Weekday AI",
+   "location": "India",
+   "level": "1-3",
+   "role": "Operations",
+   "posted": "2026-12-23T16:15:14+00:00",
+   "url": "https://www.adzuna.in/details/6018134997?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Operations Processor",
+   "company": "PrimeTalentBridge",
+   "location": "Hyderabad, Telangana",
+   "level": "1-3",
+   "role": "Operations",
+   "posted": "2026-12-23T15:19:18+00:00",
+   "url": "https://www.adzuna.in/details/6018093578?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Jul'26 : Shipping- India Junior Analyst, Process",
+   "company": "WM",
+   "location": "Gurgaon, Haryana",
+   "level": "1-3",
+   "role": "Business Analyst",
+   "posted": "2026-12-23T12:53:10+00:00",
+   "url": "https://www.adzuna.in/details/6017999804?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Software Engineer-Computer Vision",
+   "company": "Stryker",
+   "location": "Bangalore, Karnataka",
+   "level": "fresher",
+   "role": "Data Science / AI-ML",
+   "posted": "2026-12-23T12:52:38+00:00",
+   "url": "https://www.adzuna.in/details/6017999277?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "F&B - Guest Service Associate",
+   "company": "Marriott",
+   "location": "Bangalore, Karnataka",
+   "level": "1-3",
+   "role": "Other",
+   "posted": "2026-12-23T12:52:37+00:00",
+   "url": "https://www.adzuna.in/details/6017999220?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Housekeeping Room Attendant",
+   "company": "Hyatt",
+   "location": "Chennai, Tamil Nadu",
+   "level": "1-3",
+   "role": "Other",
+   "posted": "2026-12-23T12:52:12+00:00",
+   "url": "https://www.adzuna.in/details/6017998407?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Senior Engineer- Product Engineering (Reciprocating Compressors)",
+   "company": "Omterra",
+   "location": "Ahmedabad, Gujarat",
+   "level": "fresher",
+   "role": "Software Developer",
+   "posted": "2026-12-23T12:51:36+00:00",
+   "url": "https://www.adzuna.in/details/6017995391?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Junior iOS Developer",
+   "company": "Citigroup",
+   "location": "Chennai, Tamil Nadu",
+   "level": "1-3",
+   "role": "Mobile Developer",
+   "posted": "2026-12-23T12:50:01+00:00",
+   "url": "https://www.adzuna.in/details/6017993287?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Fund Accounting, Aladdin Data, Associate",
+   "company": "BlackRock",
+   "location": "Bangalore, Karnataka",
+   "level": "1-3",
+   "role": "Finance / Accounts",
+   "posted": "2026-12-23T12:49:41+00:00",
+   "url": "https://www.adzuna.in/details/6017993093?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Underwriting Associate",
+   "company": "FM India",
+   "location": "Bangalore, Karnataka",
+   "level": "1-3",
+   "role": "Other",
+   "posted": "2026-12-23T12:46:39+00:00",
+   "url": "https://www.adzuna.in/details/6017990238?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Interior Site Engineer",
+   "company": "Raveone Consultants",
+   "location": "Bangalore, Karnataka",
+   "level": "1-3",
+   "role": "Software Developer",
+   "posted": "2026-12-23T12:39:20+00:00",
+   "url": "https://www.adzuna.in/details/6017979217?utm_medium=api&utm_source=da69fc04"
+  },
   {
    "title": "Junior C++ Developer",
    "company": "nCircle Tech Pvt. Ltd.",
@@ -450,6 +549,15 @@
    "url": "https://www.adzuna.in/details/6017707881?utm_medium=api&utm_source=da69fc04"
   },
   {
+   "title": "Associate Data Engineer",
+   "company": "GitLab",
+   "location": "Bangalore, India",
+   "level": "1-3",
+   "role": "Data Engineer",
+   "posted": "2026-12-23T05:41:35-05:00",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8924952002"
+  },
+  {
    "title": "Junior Site Engineer",
    "company": "R Squire Lifestyle Developers",
    "location": "Bangalore, Karnataka",
@@ -495,33 +603,6 @@
    "url": "https://www.adzuna.in/details/6017463655?utm_medium=api&utm_source=da69fc04"
   },
   {
-   "title": "Assistant Company Secretary",
-   "company": "Weekday AI",
-   "location": "India",
-   "level": "fresher",
-   "role": "Other",
-   "posted": "2026-12-23T01:16:18+00:00",
-   "url": "https://www.adzuna.in/details/6017419028?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Gen AI Video Editor",
-   "company": "Weekday AI",
-   "location": "India",
-   "level": "1-3",
-   "role": "Data Science / AI-ML",
-   "posted": "2026-12-23T01:16:17+00:00",
-   "url": "https://www.adzuna.in/details/6017419020?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Product Designer",
-   "company": "Weekday AI",
-   "location": "India",
-   "level": "1-3",
-   "role": "Design / Creative",
-   "posted": "2026-12-23T01:16:17+00:00",
-   "url": "https://www.adzuna.in/details/6017419008?utm_medium=api&utm_source=da69fc04"
-  },
-  {
    "title": "Airport Jobs Air Ticketing Ground Staff , CSA Fresher Job",
    "company": "Fronix Services",
    "location": "Guwahati, Kamrup",
@@ -538,6 +619,24 @@
    "role": "Other",
    "posted": "2026-12-23T01:12:48+00:00",
    "url": "https://www.adzuna.in/details/6017416368?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Urgent Opening For Airport Fresher Ground Staff & Cabin Crew",
+   "company": "Fronix Services",
+   "location": "Guwahati, Kamrup",
+   "level": "fresher",
+   "role": "Other",
+   "posted": "2026-12-23T01:12:48+00:00",
+   "url": "https://www.adzuna.in/details/6017416376?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Apply For Ground Staff/Cabin Crew/Air Ticketing",
+   "company": "Fronix Services",
+   "location": "Gopalapuram, Chennai",
+   "level": "fresher",
+   "role": "Other",
+   "posted": "2026-12-23T01:12:48+00:00",
+   "url": "https://www.adzuna.in/details/6017416357?utm_medium=api&utm_source=da69fc04"
   },
   {
    "title": "Ground staff vacancies online process Direct joining",
@@ -565,24 +664,6 @@
    "role": "Other",
    "posted": "2026-12-23T01:12:48+00:00",
    "url": "https://www.adzuna.in/details/6017416362?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Urgent Opening For Airport Fresher Ground Staff & Cabin Crew",
-   "company": "Fronix Services",
-   "location": "Guwahati, Kamrup",
-   "level": "fresher",
-   "role": "Other",
-   "posted": "2026-12-23T01:12:48+00:00",
-   "url": "https://www.adzuna.in/details/6017416376?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Apply For Ground Staff/Cabin Crew/Air Ticketing",
-   "company": "Fronix Services",
-   "location": "Gopalapuram, Chennai",
-   "level": "fresher",
-   "role": "Other",
-   "posted": "2026-12-23T01:12:48+00:00",
-   "url": "https://www.adzuna.in/details/6017416357?utm_medium=api&utm_source=da69fc04"
   },
   {
    "title": "Research Associate/Research Scientist \u2013 SWCNT Sorting (ATPE Processes)",
@@ -666,42 +747,6 @@
    "url": "https://www.adzuna.in/details/6017414387?utm_medium=api&utm_source=da69fc04"
   },
   {
-   "title": "Video & Photo Editor | AR Events | Chennai",
-   "company": "Praveza Consultancy",
-   "location": "Egmore Nungambakkam, Chennai",
-   "level": "1-3",
-   "role": "Other",
-   "posted": "2026-12-23T00:51:16+00:00",
-   "url": "https://www.adzuna.in/details/6017408794?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Application Support Engineer",
-   "company": "Accenture",
-   "location": "India",
-   "level": "1-3",
-   "role": "Customer Support",
-   "posted": "2026-12-22T22:50:50+00:00",
-   "url": "https://www.adzuna.in/details/6017339272?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Process Engineer - Petrochemical",
-   "company": "KBR",
-   "location": "India",
-   "level": "1-3",
-   "role": "Software Developer",
-   "posted": "2026-12-22T22:50:11+00:00",
-   "url": "https://www.adzuna.in/details/6017338862?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Executive",
-   "company": "Vashi Integrated Solutions Limited",
-   "location": "Ahmedabad, Gujarat",
-   "level": "1-3",
-   "role": "Other",
-   "posted": "2026-12-22T22:48:48+00:00",
-   "url": "https://www.adzuna.in/details/6017338311?utm_medium=api&utm_source=da69fc04"
-  },
-  {
    "title": "Management Trainee",
    "company": "MHC",
    "location": "India",
@@ -711,33 +756,6 @@
    "url": "https://www.adzuna.in/details/6017338309?utm_medium=api&utm_source=da69fc04"
   },
   {
-   "title": "Executive",
-   "company": "EXL",
-   "location": "Noida, Ghaziabad",
-   "level": "1-3",
-   "role": "Other",
-   "posted": "2026-12-22T22:47:14+00:00",
-   "url": "https://www.adzuna.in/details/6017337885?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "HR Service Delivery New Associate",
-   "company": "Accenture",
-   "location": "India",
-   "level": "fresher",
-   "role": "HR / Recruitment",
-   "posted": "2026-12-22T22:46:56+00:00",
-   "url": "https://www.adzuna.in/details/6017337656?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Custom Software Engineer",
-   "company": "Accenture",
-   "location": "India",
-   "level": "1-3",
-   "role": "Software Developer",
-   "posted": "2026-12-22T22:46:44+00:00",
-   "url": "https://www.adzuna.in/details/6017337490?utm_medium=api&utm_source=da69fc04"
-  },
-  {
    "title": "Digital Forensics & Insider Risk Analyst",
    "company": "Shell",
    "location": "India",
@@ -745,42 +763,6 @@
    "role": "Finance / Accounts",
    "posted": "2026-12-22T22:46:43+00:00",
    "url": "https://www.adzuna.in/details/6017337466?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Associate, Operations",
-   "company": "S&P Global",
-   "location": "India",
-   "level": "1-3",
-   "role": "Operations",
-   "posted": "2026-12-22T22:45:37+00:00",
-   "url": "https://www.adzuna.in/details/6017336553?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Procurement Associate (Europe/APAC)",
-   "company": "Goodera",
-   "location": "Bangalore, Karnataka",
-   "level": "1-3",
-   "role": "Operations",
-   "posted": "2026-12-22T22:42:42+00:00",
-   "url": "https://www.adzuna.in/details/6017334319?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Project Associate",
-   "company": "IRE",
-   "location": "Chennai, Tamil Nadu",
-   "level": "1-3",
-   "role": "Other",
-   "posted": "2026-12-22T22:42:35+00:00",
-   "url": "https://www.adzuna.in/details/6017334235?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Index Data Research Associate",
-   "company": "ISS STOXX",
-   "location": "Gurgaon, Haryana",
-   "level": "1-3",
-   "role": "Other",
-   "posted": "2026-12-22T22:42:28+00:00",
-   "url": "https://www.adzuna.in/details/6017334156?utm_medium=api&utm_source=da69fc04"
   },
   {
    "title": "HR Intern",
@@ -1053,13 +1035,13 @@
    "url": "https://www.adzuna.in/details/6016378570?utm_medium=api&utm_source=da69fc04"
   },
   {
-   "title": "Airport Ground Staff Jobs At Airport Freshers Coimbatore",
+   "title": "Airport Urgent Hiring /Ground Staff / Cabin Crew / Air Hostess",
    "company": "Fronix Services",
-   "location": "Coimbatore South, Coimbatore",
+   "location": "Melur, Madurai",
    "level": "fresher",
    "role": "Other",
    "posted": "2026-12-22T05:21:30+00:00",
-   "url": "https://www.adzuna.in/details/6016378578?utm_medium=api&utm_source=da69fc04"
+   "url": "https://www.adzuna.in/details/6016378586?utm_medium=api&utm_source=da69fc04"
   },
   {
    "title": "Product Management - Lending Product(Flexi loan) | Experience : 3 -6 yrs",
