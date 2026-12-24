@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T16:22:45.879089+00:00",
+ "updated": "2026-12-24T19:13:17.776373+00:00",
  "roles": [
   "Backend Developer",
   "Business Analyst",
@@ -27,6 +27,546 @@
  ],
  "jobs": [
   {
+   "title": "account and billing executive",
+   "company": "Weekday AI",
+   "location": "India",
+   "level": "1-3",
+   "role": "Finance / Accounts",
+   "posted": "2026-12-24T22:39:06+00:00",
+   "url": "https://www.adzuna.in/details/6020036635?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Custom Software Engineer",
+   "company": "Accenture",
+   "location": "India",
+   "level": "1-3",
+   "role": "Software Developer",
+   "posted": "2026-12-24T22:37:23+00:00",
+   "url": "https://www.adzuna.in/details/6020035254?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Junior Microbiologist, Microbiologist",
+   "company": "ALS Global",
+   "location": "Bangalore, Karnataka",
+   "level": "1-3",
+   "role": "Other",
+   "posted": "2026-12-24T22:37:19+00:00",
+   "url": "https://www.adzuna.in/details/6020035207?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Application Developer",
+   "company": "Accenture",
+   "location": "India",
+   "level": "1-3",
+   "role": "Software Developer",
+   "posted": "2026-12-24T22:37:15+00:00",
+   "url": "https://www.adzuna.in/details/6020035146?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Associate 1, Managed security",
+   "company": "RSM",
+   "location": "India",
+   "level": "1-3",
+   "role": "Cybersecurity",
+   "posted": "2026-12-24T22:37:13+00:00",
+   "url": "https://www.adzuna.in/details/6020035126?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Intern Performance Marketing - Marketplace",
+   "company": "PUMA",
+   "location": "India",
+   "level": "1-3",
+   "role": "Marketing",
+   "posted": "2026-12-24T22:36:56+00:00",
+   "url": "https://www.adzuna.in/details/6020034788?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Procure to Pay Operations New Associate",
+   "company": "Accenture",
+   "location": "India",
+   "level": "fresher",
+   "role": "Operations",
+   "posted": "2026-12-24T22:36:31+00:00",
+   "url": "https://www.adzuna.in/details/6020034416?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "MS - IT Infra/Cloud - Associate-Network- operate",
+   "company": "PricewaterhouseCoopers",
+   "location": "India",
+   "level": "1-3",
+   "role": "DevOps / Cloud",
+   "posted": "2026-12-24T22:36:07+00:00",
+   "url": "https://www.adzuna.in/details/6020034171?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "HR Generalist Intern",
+   "company": "Greif",
+   "location": "India",
+   "level": "fresher",
+   "role": "HR / Recruitment",
+   "posted": "2026-12-24T22:35:57+00:00",
+   "url": "https://www.adzuna.in/details/6020034079?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Application Support Engineer",
+   "company": "Accenture",
+   "location": "India",
+   "level": "1-3",
+   "role": "Customer Support",
+   "posted": "2026-12-24T22:35:53+00:00",
+   "url": "https://www.adzuna.in/details/6020034012?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Customer Contact Comms Associate - Messaging",
+   "company": "Accenture",
+   "location": "India",
+   "level": "1-3",
+   "role": "Customer Support",
+   "posted": "2026-12-24T22:35:31+00:00",
+   "url": "https://www.adzuna.in/details/6020033544?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Procurement Operations Associate",
+   "company": "Accenture",
+   "location": "India",
+   "level": "1-3",
+   "role": "Operations",
+   "posted": "2026-12-24T22:35:21+00:00",
+   "url": "https://www.adzuna.in/details/6020033387?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Junior Engineer",
+   "company": "Cushman & Wakefield",
+   "location": "Gurgaon, Haryana",
+   "level": "1-3",
+   "role": "Software Developer",
+   "posted": "2026-12-24T22:35:15+00:00",
+   "url": "https://www.adzuna.in/details/6020033299?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Store Officer",
+   "company": "Quality HR India",
+   "location": "Diu, Daman and Diu",
+   "level": "1-3",
+   "role": "Other",
+   "posted": "2026-12-24T22:35:05+00:00",
+   "url": "https://www.adzuna.in/details/6020033173?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Sales Counsellor",
+   "company": "India\u2019s first online school",
+   "location": "Bangalore, Karnataka",
+   "level": "1-3",
+   "role": "Sales",
+   "posted": "2026-12-24T22:35:05+00:00",
+   "url": "https://www.adzuna.in/details/6020033180?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Packaging Associate (S), IN Packaging",
+   "company": "Amazon",
+   "location": "India",
+   "level": "1-3",
+   "role": "Other",
+   "posted": "2026-12-24T22:34:59+00:00",
+   "url": "https://www.adzuna.in/details/6020033025?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Business Analyst",
+   "company": "Accenture",
+   "location": "India",
+   "level": "1-3",
+   "role": "Business Analyst",
+   "posted": "2026-12-24T22:34:55+00:00",
+   "url": "https://www.adzuna.in/details/6020032950?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Guest Service Associate - Food & Beverage",
+   "company": "Marriott Hotels Resorts",
+   "location": "Indore, Madhya Pradesh",
+   "level": "1-3",
+   "role": "Other",
+   "posted": "2026-12-24T22:34:54+00:00",
+   "url": "https://www.adzuna.in/details/6020032923?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "AI Native Software Engineer",
+   "company": "Accenture",
+   "location": "India",
+   "level": "1-3",
+   "role": "Data Science / AI-ML",
+   "posted": "2026-12-24T22:34:40+00:00",
+   "url": "https://www.adzuna.in/details/6020032420?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Procurement Practice Associate",
+   "company": "Accenture",
+   "location": "India",
+   "level": "1-3",
+   "role": "Operations",
+   "posted": "2026-12-24T22:34:39+00:00",
+   "url": "https://www.adzuna.in/details/6020032386?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "HCM Functional - Associate",
+   "company": "PricewaterhouseCoopers",
+   "location": "India",
+   "level": "1-3",
+   "role": "Other",
+   "posted": "2026-12-24T22:34:38+00:00",
+   "url": "https://www.adzuna.in/details/6020032316?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Associate Customer Success Representative",
+   "company": "Mydbops",
+   "location": "Bangalore, Karnataka",
+   "level": "1-3",
+   "role": "Customer Support",
+   "posted": "2026-12-24T22:34:38+00:00",
+   "url": "https://www.adzuna.in/details/6020032254?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Banking Operations Associate",
+   "company": "Accenture",
+   "location": "India",
+   "level": "1-3",
+   "role": "Operations",
+   "posted": "2026-12-24T22:34:38+00:00",
+   "url": "https://www.adzuna.in/details/6020032258?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "AI / ML Engineer",
+   "company": "Accenture",
+   "location": "India",
+   "level": "1-3",
+   "role": "Data Science / AI-ML",
+   "posted": "2026-12-24T22:34:32+00:00",
+   "url": "https://www.adzuna.in/details/6020031762?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Associate Technical Support Consultant",
+   "company": "Harris",
+   "location": "India",
+   "level": "1-3",
+   "role": "Business Analyst",
+   "posted": "2026-12-24T22:34:31+00:00",
+   "url": "https://www.adzuna.in/details/6020031756?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Job opening for Junior Merchandiser",
+   "company": "RECEX",
+   "location": "Howrah, West Bengal",
+   "level": "fresher",
+   "role": "Sales",
+   "posted": "2026-12-24T22:33:51+00:00",
+   "url": "https://www.adzuna.in/details/6020030621?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Fresher Salesforce Business Analyst",
+   "company": "Cube84",
+   "location": "Chennai, Tamil Nadu",
+   "level": "fresher",
+   "role": "Business Analyst",
+   "posted": "2026-12-24T22:33:50+00:00",
+   "url": "https://www.adzuna.in/details/6020030590?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Engineer I Mechanical Engineering IX",
+   "company": "Vertiv Group",
+   "location": "Pune, Maharashtra",
+   "level": "fresher",
+   "role": "Software Developer",
+   "posted": "2026-12-24T22:33:47+00:00",
+   "url": "https://www.adzuna.in/details/6020030340?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Housekeeping Associate",
+   "company": "Marriott Hotels Resorts",
+   "location": "Mumbai, Maharashtra",
+   "level": "1-3",
+   "role": "Other",
+   "posted": "2026-12-24T22:33:43+00:00",
+   "url": "https://www.adzuna.in/details/6020030084?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Process Associate",
+   "company": "Thomson Reuters",
+   "location": "Hyderabad, Telangana",
+   "level": "1-3",
+   "role": "Other",
+   "posted": "2026-12-24T22:33:36+00:00",
+   "url": "https://www.adzuna.in/details/6020029867?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Associate Finance (Reconciliation)",
+   "company": "Branch International",
+   "location": "Mumbai, Maharashtra",
+   "level": "1-3",
+   "role": "Finance / Accounts",
+   "posted": "2026-12-24T22:33:29+00:00",
+   "url": "https://www.adzuna.in/details/6020029653?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Team Member - IDT",
+   "company": "Adani",
+   "location": "Ahmedabad, Gujarat",
+   "level": "fresher",
+   "role": "Other",
+   "posted": "2026-12-24T22:33:28+00:00",
+   "url": "https://www.adzuna.in/details/6020029648?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Business Associate",
+   "company": "BSR & Co",
+   "location": "Gurgaon, Haryana",
+   "level": "1-3",
+   "role": "Other",
+   "posted": "2026-12-24T22:33:23+00:00",
+   "url": "https://www.adzuna.in/details/6020029494?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Platform Operations - Management Trainee",
+   "company": "Neolytix",
+   "location": "India",
+   "level": "fresher",
+   "role": "Operations",
+   "posted": "2026-12-24T22:33:23+00:00",
+   "url": "https://www.adzuna.in/details/6020029493?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Procure to Pay Operations Associate",
+   "company": "Accenture",
+   "location": "India",
+   "level": "1-3",
+   "role": "Operations",
+   "posted": "2026-12-24T22:33:10+00:00",
+   "url": "https://www.adzuna.in/details/6020029139?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "E T Consultant (DevOps Engineer)",
+   "company": "World Bank Group",
+   "location": "Chennai, Tamil Nadu",
+   "level": "1-3",
+   "role": "DevOps / Cloud",
+   "posted": "2026-12-24T22:33:02+00:00",
+   "url": "https://www.adzuna.in/details/6020028801?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Sales Associate",
+   "company": "Venwiz",
+   "location": "Chennai, Tamil Nadu",
+   "level": "1-3",
+   "role": "Sales",
+   "posted": "2026-12-24T22:33:00+00:00",
+   "url": "https://www.adzuna.in/details/6020028675?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Event Support Executive",
+   "company": "RECEX",
+   "location": "Ahmedabad, Gujarat",
+   "level": "1-3",
+   "role": "Customer Support",
+   "posted": "2026-12-24T22:33:00+00:00",
+   "url": "https://www.adzuna.in/details/6020028677?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Graduate Engineer Trainee",
+   "company": "Johnson Controls",
+   "location": "Pune, Maharashtra",
+   "level": "fresher",
+   "role": "Software Developer",
+   "posted": "2026-12-24T22:31:45+00:00",
+   "url": "https://www.adzuna.in/details/6020026650?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Medical Associate",
+   "company": "Noora Health",
+   "location": "Richmond Town, Bangalore",
+   "level": "1-3",
+   "role": "Healthcare",
+   "posted": "2026-12-24T22:31:43+00:00",
+   "url": "https://www.adzuna.in/details/6020026527?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Executive - Events and Activation",
+   "company": "RECEX",
+   "location": "Ahmedabad, Gujarat",
+   "level": "1-3",
+   "role": "Other",
+   "posted": "2026-12-24T22:31:39+00:00",
+   "url": "https://www.adzuna.in/details/6020026344?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Banking Operations New Associate",
+   "company": "Accenture",
+   "location": "India",
+   "level": "fresher",
+   "role": "Operations",
+   "posted": "2026-12-24T22:31:23+00:00",
+   "url": "https://www.adzuna.in/details/6020025965?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Management Trainee \u2013 Tech Sales",
+   "company": "the Company",
+   "location": "Bangalore, Karnataka",
+   "level": "fresher",
+   "role": "Sales",
+   "posted": "2026-12-24T22:31:01+00:00",
+   "url": "https://www.adzuna.in/details/6020025595?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Cluster Finance Associate - Marriott Shared Service Hub Office for Prestige Hotels",
+   "company": "Marriott Hotels Resorts",
+   "location": "Bangalore, Karnataka",
+   "level": "1-3",
+   "role": "Finance / Accounts",
+   "posted": "2026-12-24T22:30:46+00:00",
+   "url": "https://www.adzuna.in/details/6020025360?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Associate (Audit & Assurance)",
+   "company": "Mantras2Success",
+   "location": "Mumbai, Maharashtra",
+   "level": "1-3",
+   "role": "Finance / Accounts",
+   "posted": "2026-12-24T22:29:32+00:00",
+   "url": "https://www.adzuna.in/details/6020023960?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Associate Client Order Coordinator",
+   "company": "CSC",
+   "location": "India",
+   "level": "1-3",
+   "role": "Operations",
+   "posted": "2026-12-24T22:28:14+00:00",
+   "url": "https://www.adzuna.in/details/6020023201?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Record to Report Ops Associate",
+   "company": "Accenture",
+   "location": "India",
+   "level": "1-3",
+   "role": "Other",
+   "posted": "2026-12-24T22:28:07+00:00",
+   "url": "https://www.adzuna.in/details/6020023128?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Mgr-Revenue",
+   "company": "Marriott Hotels Resorts",
+   "location": "Amritsar, Punjab",
+   "level": "1-3",
+   "role": "Other",
+   "posted": "2026-12-24T22:27:55+00:00",
+   "url": "https://www.adzuna.in/details/6020023049?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Trainee, Inventory Management",
+   "company": "Saks",
+   "location": "India",
+   "level": "fresher",
+   "role": "Other",
+   "posted": "2026-12-24T22:27:51+00:00",
+   "url": "https://www.adzuna.in/details/6020022996?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Test Engineer (QA testing, Salescloud  Jmeter)",
+   "company": "Gartner",
+   "location": "India",
+   "level": "1-3",
+   "role": "Testing / QA",
+   "posted": "2026-12-24T22:27:44+00:00",
+   "url": "https://www.adzuna.in/details/6020022937?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Strategic Finance Associate",
+   "company": "Refold AI",
+   "location": "Bangalore, Karnataka",
+   "level": "1-3",
+   "role": "Finance / Accounts",
+   "posted": "2026-12-24T22:27:34+00:00",
+   "url": "https://www.adzuna.in/details/6020022859?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Assistant Manager Front Desk",
+   "company": "Marriott Hotels Resorts",
+   "location": "Goa, India",
+   "level": "fresher",
+   "role": "Other",
+   "posted": "2026-12-24T22:27:28+00:00",
+   "url": "https://www.adzuna.in/details/6020022733?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Intern / Co-Op Technical",
+   "company": "KLA",
+   "location": "India",
+   "level": "fresher",
+   "role": "Other",
+   "posted": "2026-12-24T22:27:28+00:00",
+   "url": "https://www.adzuna.in/details/6020022734?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Technical Manager_Product-Support_0627__1005411_HRR",
+   "company": "Kotak Mahindra Bank",
+   "location": "Nashik, Maharashtra",
+   "level": "1-3",
+   "role": "Customer Support",
+   "posted": "2026-12-24T22:26:59+00:00",
+   "url": "https://www.adzuna.in/details/6020021998?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Junior Sous Chef",
+   "company": "Marriott Hotels Resorts",
+   "location": "Pune, Maharashtra",
+   "level": "fresher",
+   "role": "Other",
+   "posted": "2026-12-24T22:26:56+00:00",
+   "url": "https://www.adzuna.in/details/6020021942?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Intern-Marketing & Proposals",
+   "company": "Emerson",
+   "location": "Noida, Ghaziabad",
+   "level": "fresher",
+   "role": "Marketing",
+   "posted": "2026-12-24T22:26:42+00:00",
+   "url": "https://www.adzuna.in/details/6020021625?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Business Advisory New Associate",
+   "company": "Accenture",
+   "location": "India",
+   "level": "fresher",
+   "role": "Other",
+   "posted": "2026-12-24T22:26:42+00:00",
+   "url": "https://www.adzuna.in/details/6020021630?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Trainee Screener",
+   "company": "Adani",
+   "location": "Navi Mumbai, Maharashtra",
+   "level": "fresher",
+   "role": "Other",
+   "posted": "2026-12-24T22:23:10+00:00",
+   "url": "https://www.adzuna.in/details/6020018621?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Fund Accountant - CA Fresher Bangalore",
+   "company": "CSC",
+   "location": "Mumbai, Maharashtra",
+   "level": "fresher",
+   "role": "Finance / Accounts",
+   "posted": "2026-12-24T22:22:39+00:00",
+   "url": "https://www.adzuna.in/details/6020017337?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Graduate Engineer Trainee (GET) - Engineering Design",
+   "company": "Deliver",
+   "location": "Bangalore, Karnataka",
+   "level": "fresher",
+   "role": "Design / Creative",
+   "posted": "2026-12-24T22:17:21+00:00",
+   "url": "https://www.adzuna.in/details/6020013091?utm_medium=api&utm_source=da69fc04"
+  },
+  {
    "title": "Junior Business Development Associate",
    "company": "AcceleratorX",
    "location": "Bangalore, Karnataka",
@@ -36,60 +576,6 @@
    "url": "https://www.adzuna.in/details/6019909769?utm_medium=api&utm_source=da69fc04"
   },
   {
-   "title": "Shopify Developer",
-   "company": "WePix Digital Media LLP",
-   "location": "Tirupur, Erode",
-   "level": "1-3",
-   "role": "Software Developer",
-   "posted": "2026-12-24T18:56:01+00:00",
-   "url": "https://www.adzuna.in/details/6019909765?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Business Development Executive",
-   "company": "Infinity Assurance Solutions Private Limited",
-   "location": "India",
-   "level": "1-3",
-   "role": "Sales",
-   "posted": "2026-12-24T18:56:00+00:00",
-   "url": "https://www.adzuna.in/details/6019909757?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Graphic Designer",
-   "company": "3minds",
-   "location": "Mumbai, Maharashtra",
-   "level": "1-3",
-   "role": "Design / Creative",
-   "posted": "2026-12-24T18:26:30+00:00",
-   "url": "https://www.adzuna.in/details/6019872859?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Junior Associate",
-   "company": "Avery Dennison",
-   "location": "Bangalore, Karnataka",
-   "level": "1-3",
-   "role": "Other",
-   "posted": "2026-12-24T18:26:28+00:00",
-   "url": "https://www.adzuna.in/details/6019872331?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Associate - Customer Service",
-   "company": "Entain",
-   "location": "Hyderabad, Telangana",
-   "level": "1-3",
-   "role": "Customer Support",
-   "posted": "2026-12-24T18:26:28+00:00",
-   "url": "https://www.adzuna.in/details/6019872445?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "CA- Income Tax and Audit",
-   "company": "Weekday AI",
-   "location": "Surat, Gujarat",
-   "level": "1-3",
-   "role": "Finance / Accounts",
-   "posted": "2026-12-24T18:26:28+00:00",
-   "url": "https://www.adzuna.in/details/6019872362?utm_medium=api&utm_source=da69fc04"
-  },
-  {
    "title": "Digital Marketing Intern",
    "company": "Fireblaze AI School",
    "location": "Nagpur, Maharashtra",
@@ -97,24 +583,6 @@
    "role": "Marketing",
    "posted": "2026-12-24T18:26:27+00:00",
    "url": "https://www.adzuna.in/details/6019872217?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Junior Engineer - PCB Layout (BU-LED)",
-   "company": "Liebherr Tower Cranes",
-   "location": "Pune, Maharashtra",
-   "level": "1-3",
-   "role": "Software Developer",
-   "posted": "2026-12-24T18:26:27+00:00",
-   "url": "https://www.adzuna.in/details/6019872191?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Require a Billing Executive in Thrissur, Kerala",
-   "company": "TestHiring",
-   "location": "Thrissur, Kerala",
-   "level": "1-3",
-   "role": "Other",
-   "posted": "2026-12-24T18:26:27+00:00",
-   "url": "https://www.adzuna.in/details/6019872193?utm_medium=api&utm_source=da69fc04"
   },
   {
    "title": "Urgent Opening For Airport Fresher Ground Staff & Cabin Crew",
@@ -216,24 +684,6 @@
    "url": "https://www.adzuna.in/details/6019591915?utm_medium=api&utm_source=da69fc04"
   },
   {
-   "title": "Junior Assistant - Electrical (GFS - Mission Critical) - 2027 Batch Campus Recruitment",
-   "company": "Burns & McDonnell",
-   "location": "Mumbai, Maharashtra",
-   "level": "fresher",
-   "role": "HR / Recruitment",
-   "posted": "2026-12-24T12:52:27+00:00",
-   "url": "https://www.adzuna.in/details/6019553959?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Accounting Services Associate I",
-   "company": "Conduent",
-   "location": "Kochi, Ernakulam",
-   "level": "1-3",
-   "role": "Finance / Accounts",
-   "posted": "2026-12-24T12:50:27+00:00",
-   "url": "https://www.adzuna.in/details/6019551528?utm_medium=api&utm_source=da69fc04"
-  },
-  {
    "title": "Credit Portfolio Analytics - Existing Customer Management - Analyst I",
    "company": "Citigroup",
    "location": "Gurgaon, Haryana",
@@ -250,24 +700,6 @@
    "role": "Other",
    "posted": "2026-12-24T12:50:22+00:00",
    "url": "https://www.adzuna.in/details/6019551499?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Store Keeper",
-   "company": "r3 Consultant",
-   "location": "India",
-   "level": "1-3",
-   "role": "Other",
-   "posted": "2026-12-24T12:38:05+00:00",
-   "url": "https://www.adzuna.in/details/6019529168?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Application Tech Support Executive",
-   "company": "Arting Digital Private Limited",
-   "location": "M A Marg, Mumbai",
-   "level": "1-3",
-   "role": "Customer Support",
-   "posted": "2026-12-24T10:57:54+00:00",
-   "url": "https://www.adzuna.in/details/6019410763?utm_medium=api&utm_source=da69fc04"
   },
   {
    "title": "Digital Marketing Executive",
@@ -288,24 +720,6 @@
    "url": "https://www.adzuna.in/details/6019410722?utm_medium=api&utm_source=da69fc04"
   },
   {
-   "title": "Inside Sales Executive",
-   "company": "Arting Digital Private Limited",
-   "location": "M A Marg, Mumbai",
-   "level": "1-3",
-   "role": "Sales",
-   "posted": "2026-12-24T10:57:53+00:00",
-   "url": "https://www.adzuna.in/details/6019410748?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Garment QC ( Jaipur)",
-   "company": "Naukripay",
-   "location": "Sanganer, Jaipur",
-   "level": "1-3",
-   "role": "Other",
-   "posted": "2026-12-24T10:57:51+00:00",
-   "url": "https://www.adzuna.in/details/6019410648?utm_medium=api&utm_source=da69fc04"
-  },
-  {
    "title": "Relationship Officer",
    "company": "kalyani motors pvt ltd",
    "location": "Bangalore, Karnataka",
@@ -324,33 +738,6 @@
    "url": "https://www.adzuna.in/details/6019330183?utm_medium=api&utm_source=da69fc04"
   },
   {
-   "title": "Mechanical Technician",
-   "company": "T & M Services Consulting Private Limited",
-   "location": "Bharuch, Gujarat",
-   "level": "1-3",
-   "role": "Other",
-   "posted": "2026-12-24T10:30:25+00:00",
-   "url": "https://www.adzuna.in/details/6019330154?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Counter Sales Executive (Rotational Shift)",
-   "company": "Alpauls",
-   "location": "Navi Mumbai, Maharashtra",
-   "level": "1-3",
-   "role": "Sales",
-   "posted": "2026-12-24T10:29:16+00:00",
-   "url": "https://www.adzuna.in/details/6019327980?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Genome Analyst",
-   "company": "HaystackAnalytics Pvt Ltd",
-   "location": "Navi Mumbai, Maharashtra",
-   "level": "1-3",
-   "role": "Business Analyst",
-   "posted": "2026-12-24T10:29:16+00:00",
-   "url": "https://www.adzuna.in/details/6019327966?utm_medium=api&utm_source=da69fc04"
-  },
-  {
    "title": "Management Trainee",
    "company": "Octa Byte AI Pvt Ltd",
    "location": "Bangalore, Karnataka",
@@ -358,51 +745,6 @@
    "role": "Other",
    "posted": "2026-12-24T10:29:15+00:00",
    "url": "https://www.adzuna.in/details/6019327868?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Recruitment Healthcare",
-   "company": "Engage Experts International",
-   "location": "Ahmedabad, Gujarat",
-   "level": "1-3",
-   "role": "HR / Recruitment",
-   "posted": "2026-12-24T10:29:15+00:00",
-   "url": "https://www.adzuna.in/details/6019327919?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Junior Admin Executive (Manufacturing, factory, warehouse)",
-   "company": "Careerbloc",
-   "location": "Kolkata, West Bengal",
-   "level": "1-3",
-   "role": "Operations",
-   "posted": "2026-12-24T10:29:15+00:00",
-   "url": "https://www.adzuna.in/details/6019327861?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Social Media Executive - Anna Nagar",
-   "company": "Sanvi Business Solutions",
-   "location": "Ambattur, Tiruvallur",
-   "level": "1-3",
-   "role": "Marketing",
-   "posted": "2026-12-24T10:29:15+00:00",
-   "url": "https://www.adzuna.in/details/6019327918?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "CRM Executive (Cold Calling)",
-   "company": "Globelance",
-   "location": "Kolkata, West Bengal",
-   "level": "1-3",
-   "role": "Customer Support",
-   "posted": "2026-12-24T10:29:15+00:00",
-   "url": "https://www.adzuna.in/details/6019327870?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Study abroad counsellor",
-   "company": "Neuraleap Technologies Group",
-   "location": "India",
-   "level": "1-3",
-   "role": "Sales",
-   "posted": "2026-12-24T10:29:15+00:00",
-   "url": "https://www.adzuna.in/details/6019327921?utm_medium=api&utm_source=da69fc04"
   },
   {
    "title": "Team Member Customer Service",
@@ -430,15 +772,6 @@
    "role": "Other",
    "posted": "2026-12-24T10:06:30+00:00",
    "url": "https://www.adzuna.in/details/6019309861?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Gym trainer",
-   "company": "A to z",
-   "location": "Jamshedpur, East Singhbhum",
-   "level": "1-3",
-   "role": "Teaching / Education",
-   "posted": "2026-12-24T10:06:30+00:00",
-   "url": "https://www.adzuna.in/details/6019309864?utm_medium=api&utm_source=da69fc04"
   },
   {
    "title": "Apply For Ground Staff / Cabin Crew / Ticket Checker",
@@ -522,15 +855,6 @@
    "url": "https://www.adzuna.in/details/6019247356?utm_medium=api&utm_source=da69fc04"
   },
   {
-   "title": "HR admin ( Jaipur)",
-   "company": "Naukripay",
-   "location": "Sanganer, Jaipur",
-   "level": "1-3",
-   "role": "HR / Recruitment",
-   "posted": "2026-12-24T07:04:04+00:00",
-   "url": "https://www.adzuna.in/details/6019247357?utm_medium=api&utm_source=da69fc04"
-  },
-  {
    "title": "Book Cover Designers (Freshers Welcome) for (US/India MNC)",
    "company": "Stardom Books ",
    "location": "Bangalore, Karnataka",
@@ -540,42 +864,6 @@
    "url": "https://www.adzuna.in/details/6018755501?utm_medium=api&utm_source=da69fc04"
   },
   {
-   "title": "Front Office Associate",
-   "company": "Westin Hotels & Resorts",
-   "location": "Pune, Maharashtra",
-   "level": "1-3",
-   "role": "Other",
-   "posted": "2026-12-24T02:03:03+00:00",
-   "url": "https://www.adzuna.in/details/6018755477?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Services Support Associate II - Talent Acquisition - Business Recruiting Coordination - Hyderabad",
-   "company": "Deloitte",
-   "location": "Hyderabad, Telangana",
-   "level": "fresher",
-   "role": "Customer Support",
-   "posted": "2026-12-24T02:03:02+00:00",
-   "url": "https://www.adzuna.in/details/6018755406?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Research Associate - Food Retail",
-   "company": "UBS",
-   "location": "Hyderabad, Telangana",
-   "level": "1-3",
-   "role": "Other",
-   "posted": "2026-12-24T02:03:02+00:00",
-   "url": "https://www.adzuna.in/details/6018755387?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Billing Associate",
-   "company": "Thomson Reuters",
-   "location": "India",
-   "level": "1-3",
-   "role": "Other",
-   "posted": "2026-12-24T02:03:01+00:00",
-   "url": "https://www.adzuna.in/details/6018755349?utm_medium=api&utm_source=da69fc04"
-  },
-  {
    "title": "Battery Repair Technician",
    "company": "Happiest Resume",
    "location": "India",
@@ -583,15 +871,6 @@
    "role": "Other",
    "posted": "2026-12-24T01:00:51+00:00",
    "url": "https://www.adzuna.in/details/6018714309?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Payroll & Compliance Executive",
-   "company": "Happiest Resume",
-   "location": "Bangalore, Karnataka",
-   "level": "1-3",
-   "role": "Finance / Accounts",
-   "posted": "2026-12-24T01:00:51+00:00",
-   "url": "https://www.adzuna.in/details/6018714314?utm_medium=api&utm_source=da69fc04"
   },
   {
    "title": "Product Management Intern",
@@ -612,60 +891,6 @@
    "url": "https://www.adzuna.in/details/6018706682?utm_medium=api&utm_source=da69fc04"
   },
   {
-   "title": "IT Recruiter",
-   "company": "Parent Organization",
-   "location": "New Delhi, Delhi",
-   "level": "1-3",
-   "role": "HR / Recruitment",
-   "posted": "2026-12-24T00:33:24+00:00",
-   "url": "https://www.adzuna.in/details/6018706594?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Specialist - Transactional Services",
-   "company": "Marsh McLennan",
-   "location": "India",
-   "level": "fresher",
-   "role": "Other",
-   "posted": "2026-12-23T22:46:30+00:00",
-   "url": "https://www.adzuna.in/details/6018613512?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Guest Service Associate - Food and Beverage Service",
-   "company": "Marriott Hotels Resorts",
-   "location": "India",
-   "level": "1-3",
-   "role": "Other",
-   "posted": "2026-12-23T22:46:17+00:00",
-   "url": "https://www.adzuna.in/details/6018613360?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Workday HCM- Associate 2",
-   "company": "PricewaterhouseCoopers",
-   "location": "India",
-   "level": "1-3",
-   "role": "Other",
-   "posted": "2026-12-23T22:46:01+00:00",
-   "url": "https://www.adzuna.in/details/6018613159?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Application Support Engineer",
-   "company": "Accenture",
-   "location": "India",
-   "level": "1-3",
-   "role": "Customer Support",
-   "posted": "2026-12-23T22:45:51+00:00",
-   "url": "https://www.adzuna.in/details/6018613037?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Procure to Pay Operations Associate",
-   "company": "Accenture",
-   "location": "India",
-   "level": "1-3",
-   "role": "Operations",
-   "posted": "2026-12-23T22:45:38+00:00",
-   "url": "https://www.adzuna.in/details/6018612855?utm_medium=api&utm_source=da69fc04"
-  },
-  {
    "title": "Transaction Processing Associate I",
    "company": "Conduent",
    "location": "Visakhapatnam, Andhra Pradesh",
@@ -673,33 +898,6 @@
    "role": "Other",
    "posted": "2026-12-23T22:45:37+00:00",
    "url": "https://www.adzuna.in/details/6018612842?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Software Development Engineer in Test (SDET)",
-   "company": "Zensar Technologies",
-   "location": "India",
-   "level": "1-3",
-   "role": "Testing / QA",
-   "posted": "2026-12-23T22:45:26+00:00",
-   "url": "https://www.adzuna.in/details/6018612719?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Learning & Development Associate",
-   "company": "Marriott Hotels Resorts",
-   "location": "New Delhi, Delhi",
-   "level": "1-3",
-   "role": "Other",
-   "posted": "2026-12-23T22:45:22+00:00",
-   "url": "https://www.adzuna.in/details/6018612686?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Recruitment Specialist",
-   "company": "Fresh Prints",
-   "location": "India",
-   "level": "fresher",
-   "role": "HR / Recruitment",
-   "posted": "2026-12-23T22:45:14+00:00",
-   "url": "https://www.adzuna.in/details/6018612607?utm_medium=api&utm_source=da69fc04"
   },
   {
    "title": "Assistant Manager Housekeeping",
@@ -727,24 +925,6 @@
    "role": "Business Analyst",
    "posted": "2026-12-23T22:43:50+00:00",
    "url": "https://www.adzuna.in/details/6018611653?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "AES Salesforce Developer \u2013 Associate",
-   "company": "PricewaterhouseCoopers",
-   "location": "India",
-   "level": "1-3",
-   "role": "Software Developer",
-   "posted": "2026-12-23T22:43:45+00:00",
-   "url": "https://www.adzuna.in/details/6018611580?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "HR Service Delivery New Associate",
-   "company": "Accenture",
-   "location": "India",
-   "level": "fresher",
-   "role": "HR / Recruitment",
-   "posted": "2026-12-23T22:43:30+00:00",
-   "url": "https://www.adzuna.in/details/6018611407?utm_medium=api&utm_source=da69fc04"
   },
   {
    "title": "Associate Cost controller",
@@ -792,24 +972,6 @@
    "url": "https://www.adzuna.in/details/6018597049?utm_medium=api&utm_source=da69fc04"
   },
   {
-   "title": "Powder Coating Operator/Male/HPS/2026/965",
-   "company": "Harsh Placement Services",
-   "location": "Dadra and Nagar Haveli, India",
-   "level": "1-3",
-   "role": "Other",
-   "posted": "2026-12-23T22:33:18+00:00",
-   "url": "https://www.adzuna.in/details/6018596578?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Software Engineer- Computer Vision",
-   "company": "Stryker",
-   "location": "India",
-   "level": "fresher",
-   "role": "Data Science / AI-ML",
-   "posted": "2026-12-23T22:28:04+00:00",
-   "url": "https://www.adzuna.in/details/6018591165?utm_medium=api&utm_source=da69fc04"
-  },
-  {
    "title": "Trainee System Engineer",
    "company": "Fronius",
    "location": "Hyderabad, Telangana",
@@ -846,15 +1008,6 @@
    "url": "https://www.adzuna.in/details/6018580201?utm_medium=api&utm_source=da69fc04"
   },
   {
-   "title": "Grinder / Male/HPS/2026/966",
-   "company": "Harsh Placement Services",
-   "location": "Dadra and Nagar Haveli, India",
-   "level": "1-3",
-   "role": "Other",
-   "posted": "2026-12-23T22:20:07+00:00",
-   "url": "https://www.adzuna.in/details/6018579390?utm_medium=api&utm_source=da69fc04"
-  },
-  {
    "title": "Junior Graphic Designer Urgently Required at Goregaon Mumbai",
    "company": "EducoHire",
    "location": "Goregaon West, Mumbai",
@@ -864,69 +1017,6 @@
    "url": "https://www.adzuna.in/details/6018541548?utm_medium=api&utm_source=da69fc04"
   },
   {
-   "title": "Java Spring Boot Developer Intern (Unpaid)",
-   "company": "TheCodersHub",
-   "location": "India",
-   "level": "fresher",
-   "role": "Backend Developer",
-   "posted": "2026-12-23T18:53:44+00:00",
-   "url": "https://www.adzuna.in/details/6018358672?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Branch Gold Loan Executive",
-   "company": "The Muthoot Group",
-   "location": "Vijayawada, Krishna",
-   "level": "fresher",
-   "role": "Other",
-   "posted": "2026-12-23T18:26:21+00:00",
-   "url": "https://www.adzuna.in/details/6018314704?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Talent Acquisition Specialist \u2013 IT Recruitment",
-   "company": "Codewinglet Private Limited",
-   "location": "Surat, Gujarat",
-   "level": "fresher",
-   "role": "HR / Recruitment",
-   "posted": "2026-12-23T18:26:20+00:00",
-   "url": "https://www.adzuna.in/details/6018314398?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Graphic Designer",
-   "company": "Accel Digital Ad Operations",
-   "location": "Pune, Maharashtra",
-   "level": "fresher",
-   "role": "Design / Creative",
-   "posted": "2026-12-23T18:26:20+00:00",
-   "url": "https://www.adzuna.in/details/6018314534?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Video Editor",
-   "company": "Alttred Miinds",
-   "location": "Bangalore, Karnataka",
-   "level": "1-3",
-   "role": "Design / Creative",
-   "posted": "2026-12-23T18:26:19+00:00",
-   "url": "https://www.adzuna.in/details/6018314244?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Associate - Inside Sales",
-   "company": "smallcase",
-   "location": "Mumbai, Maharashtra",
-   "level": "1-3",
-   "role": "Sales",
-   "posted": "2026-12-23T18:26:19+00:00",
-   "url": "https://www.adzuna.in/details/6018314330?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Chartered Accountant",
-   "company": "VRecruitFirst",
-   "location": "Ahmedabad, Gujarat",
-   "level": "fresher",
-   "role": "Finance / Accounts",
-   "posted": "2026-12-23T18:26:19+00:00",
-   "url": "https://www.adzuna.in/details/6018314239?utm_medium=api&utm_source=da69fc04"
-  },
-  {
    "title": "Guest Service Associate - Housekeeping",
    "company": "AccorHotel",
    "location": "New Delhi, Delhi",
@@ -934,24 +1024,6 @@
    "role": "Other",
    "posted": "2026-12-23T18:26:19+00:00",
    "url": "https://www.adzuna.in/details/6018314311?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "ASE I",
-   "company": "Olive Crypto Systems Pvt. Ltd.",
-   "location": "Hyderabad, Telangana",
-   "level": "fresher",
-   "role": "Other",
-   "posted": "2026-12-23T18:07:15+00:00",
-   "url": "https://www.adzuna.in/details/6018299972?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Business Development Executive",
-   "company": "HiroJet",
-   "location": "Raipur, Chhattisgarh",
-   "level": "fresher",
-   "role": "Sales",
-   "posted": "2026-12-23T18:07:15+00:00",
-   "url": "https://www.adzuna.in/details/6018299900?utm_medium=api&utm_source=da69fc04"
   },
   {
    "title": "Sous Chef-Junior",
