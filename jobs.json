@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T19:13:17.776373+00:00",
+ "updated": "2026-12-24T21:57:03.953267+00:00",
  "roles": [
   "Backend Developer",
   "Business Analyst",
@@ -26,6 +26,24 @@
   "Other"
  ],
  "jobs": [
+  {
+   "title": "HR Recruiter",
+   "company": "YO IT Consulting",
+   "location": "Surat, Gujarat",
+   "level": "1-3",
+   "role": "HR / Recruitment",
+   "posted": "2026-12-25T02:28:23+00:00",
+   "url": "https://www.adzuna.in/details/6020185340?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Video Editor & Content Creator",
+   "company": "HAMMOQ",
+   "location": "Ujjain, Madhya Pradesh",
+   "level": "1-3",
+   "role": "Design / Creative",
+   "posted": "2026-12-25T01:34:49+00:00",
+   "url": "https://www.adzuna.in/details/6020173216?utm_medium=api&utm_source=da69fc04"
+  },
   {
    "title": "account and billing executive",
    "company": "Weekday AI",
@@ -522,24 +540,6 @@
    "url": "https://www.adzuna.in/details/6020021942?utm_medium=api&utm_source=da69fc04"
   },
   {
-   "title": "Intern-Marketing & Proposals",
-   "company": "Emerson",
-   "location": "Noida, Ghaziabad",
-   "level": "fresher",
-   "role": "Marketing",
-   "posted": "2026-12-24T22:26:42+00:00",
-   "url": "https://www.adzuna.in/details/6020021625?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Business Advisory New Associate",
-   "company": "Accenture",
-   "location": "India",
-   "level": "fresher",
-   "role": "Other",
-   "posted": "2026-12-24T22:26:42+00:00",
-   "url": "https://www.adzuna.in/details/6020021630?utm_medium=api&utm_source=da69fc04"
-  },
-  {
    "title": "Trainee Screener",
    "company": "Adani",
    "location": "Navi Mumbai, Maharashtra",
@@ -621,15 +621,6 @@
    "url": "https://www.adzuna.in/details/6019822434?utm_medium=api&utm_source=da69fc04"
   },
   {
-   "title": "Airport Ground Staff Jobs at Airport - Freshers",
-   "company": "Fronix Services",
-   "location": "Trivandrum, Thiruvananthapuram",
-   "level": "fresher",
-   "role": "Other",
-   "posted": "2026-12-24T17:04:33+00:00",
-   "url": "https://www.adzuna.in/details/6019822445?utm_medium=api&utm_source=da69fc04"
-  },
-  {
    "title": "Airline Ground Staff Vacancies | Airline Ground Staff & Cabin Crew",
    "company": "Fronix Services",
    "location": "Melur, Madurai",
@@ -655,6 +646,15 @@
    "role": "Other",
    "posted": "2026-12-24T17:04:33+00:00",
    "url": "https://www.adzuna.in/details/6019822435?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Airport Ground Staff Jobs at Airport - Freshers",
+   "company": "Fronix Services",
+   "location": "Trivandrum, Thiruvananthapuram",
+   "level": "fresher",
+   "role": "Other",
+   "posted": "2026-12-24T17:04:33+00:00",
+   "url": "https://www.adzuna.in/details/6019822445?utm_medium=api&utm_source=da69fc04"
   },
   {
    "title": "Customer care executive ( Pune )",
@@ -774,15 +774,6 @@
    "url": "https://www.adzuna.in/details/6019309861?utm_medium=api&utm_source=da69fc04"
   },
   {
-   "title": "Apply For Ground Staff / Cabin Crew / Ticket Checker",
-   "company": "Fronix Services",
-   "location": "Melur, Madurai",
-   "level": "fresher",
-   "role": "Other",
-   "posted": "2026-12-24T07:04:22+00:00",
-   "url": "https://www.adzuna.in/details/6019247512?utm_medium=api&utm_source=da69fc04"
-  },
-  {
    "title": "Technical Sales Engineer",
    "company": "Samuthkarsh Ventures",
    "location": "Banashankari, Bangalore",
@@ -790,15 +781,6 @@
    "role": "Sales",
    "posted": "2026-12-24T07:04:22+00:00",
    "url": "https://www.adzuna.in/details/6019247526?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Job Opportunity In Airport For Fresher & Experience All Candidates",
-   "company": "Fronix Services",
-   "location": "Richmond Town, Bangalore",
-   "level": "fresher",
-   "role": "Other",
-   "posted": "2026-12-24T07:04:22+00:00",
-   "url": "https://www.adzuna.in/details/6019247522?utm_medium=api&utm_source=da69fc04"
   },
   {
    "title": "Airline Ticketing Executive / Travel Consultant / airport ground staff",
@@ -819,13 +801,13 @@
    "url": "https://www.adzuna.in/details/6019247519?utm_medium=api&utm_source=da69fc04"
   },
   {
-   "title": "AIRPORT LARGEST JOBS VACANCY GROUND STAFF & TICKET CHECKER",
+   "title": "Apply For Ground Staff / Cabin Crew / Ticket Checker",
    "company": "Fronix Services",
-   "location": "Saidapet, Chennai",
+   "location": "Melur, Madurai",
    "level": "fresher",
    "role": "Other",
    "posted": "2026-12-24T07:04:22+00:00",
-   "url": "https://www.adzuna.in/details/6019247513?utm_medium=api&utm_source=da69fc04"
+   "url": "https://www.adzuna.in/details/6019247512?utm_medium=api&utm_source=da69fc04"
   },
   {
    "title": "Ground Staff Candidate Hire In Airlines Company.",
@@ -835,6 +817,24 @@
    "role": "Other",
    "posted": "2026-12-24T07:04:22+00:00",
    "url": "https://www.adzuna.in/details/6019247525?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "AIRPORT LARGEST JOBS VACANCY GROUND STAFF & TICKET CHECKER",
+   "company": "Fronix Services",
+   "location": "Saidapet, Chennai",
+   "level": "fresher",
+   "role": "Other",
+   "posted": "2026-12-24T07:04:22+00:00",
+   "url": "https://www.adzuna.in/details/6019247513?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Job Opportunity In Airport For Fresher & Experience All Candidates",
+   "company": "Fronix Services",
+   "location": "Richmond Town, Bangalore",
+   "level": "fresher",
+   "role": "Other",
+   "posted": "2026-12-24T07:04:22+00:00",
+   "url": "https://www.adzuna.in/details/6019247522?utm_medium=api&utm_source=da69fc04"
   },
   {
    "title": "Solar energy ( Ahmedabad)",
@@ -1082,11 +1082,11 @@
   {
    "title": "Associate Technical Services Engineer, Cloud",
    "company": "MongoDB",
-   "location": "Bengaluru",
+   "location": "Gurugram",
    "level": "1-3",
    "role": "DevOps / Cloud",
-   "posted": "2026-12-23T07:54:36-05:00",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8511249"
+   "posted": "2026-12-23T07:39:22-05:00",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8511228"
   },
   {
    "title": "Brand Trainee / Management Trainee",
@@ -1096,15 +1096,6 @@
    "role": "Marketing",
    "posted": "2026-12-23T01:06:29+00:00",
    "url": "https://www.adzuna.in/details/6017414387?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Product Management - Lending Product(Flexi loan) | Experience : 3 -6 yrs",
-   "company": "Paytm",
-   "location": "Bengaluru, Karnataka",
-   "level": "1-3",
-   "role": "Product",
-   "posted": "2026-12-21T20:23:34.894000+00:00",
-   "url": "https://jobs.lever.co/paytm/ad86b3f8-98f6-4bbe-b36e-46bd33308f0a"
   }
  ]
 }
