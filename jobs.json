@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T18:58:18.008755+00:00",
+ "updated": "2026-12-25T22:45:02.396579+00:00",
  "roles": [
   "Backend Developer",
   "Business Analyst",
@@ -26,6 +26,33 @@
   "Other"
  ],
  "jobs": [
+  {
+   "title": "Psychologist (Kannada Speaking - WFO)",
+   "company": "Untangle - Counselling & Psychotherapy",
+   "location": "Bangalore, Karnataka",
+   "level": "1-3",
+   "role": "Other",
+   "posted": "2026-12-26T02:29:08+00:00",
+   "url": "https://www.adzuna.in/details/6021129056?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "UnifyCX",
+   "location": "India",
+   "level": "1-3",
+   "role": "Data Engineer",
+   "posted": "2026-12-26T02:29:08+00:00",
+   "url": "https://www.adzuna.in/details/6021128992?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Field Surveyor",
+   "company": "Happiest Resume",
+   "location": "Kanpur Dehat, Uttar Pradesh",
+   "level": "fresher",
+   "role": "Other",
+   "posted": "2026-12-26T01:03:59+00:00",
+   "url": "https://www.adzuna.in/details/6021112047?utm_medium=api&utm_source=da69fc04"
+  },
   {
    "title": "Urgent Opening For Airport Fresher Ground Staff & Cabin Crew",
    "company": "Fronix Services",
@@ -484,15 +511,6 @@
    "role": "Other",
    "posted": "2026-12-25T12:50:36+00:00",
    "url": "https://www.adzuna.in/details/6020544182?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Packaging Associate (S), IN Packaging",
-   "company": "Amazon",
-   "location": "Bangalore, Karnataka",
-   "level": "1-3",
-   "role": "Other",
-   "posted": "2026-12-25T12:50:00+00:00",
-   "url": "https://www.adzuna.in/details/6020543672?utm_medium=api&utm_source=da69fc04"
   },
   {
    "title": "Telecaller/ Academic Counsellor",
@@ -1008,24 +1026,6 @@
    "url": "https://www.adzuna.in/details/6019327868?utm_medium=api&utm_source=da69fc04"
   },
   {
-   "title": "Consultant Microbiologist",
-   "company": "Medico Hub",
-   "location": "Amritsar, Punjab",
-   "level": "fresher",
-   "role": "Business Analyst",
-   "posted": "2026-12-24T10:29:15+00:00",
-   "url": "https://www.adzuna.in/details/6019327902?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "B2B Sales Executive",
-   "company": "Adhvanik Energy",
-   "location": "Ahmedabad, Gujarat",
-   "level": "fresher",
-   "role": "Sales",
-   "posted": "2026-12-24T10:29:14+00:00",
-   "url": "https://www.adzuna.in/details/6019327835?utm_medium=api&utm_source=da69fc04"
-  },
-  {
    "title": "Product Management Intern",
    "company": "Rubrik",
    "location": "Bangalore",
@@ -1037,11 +1037,11 @@
   {
    "title": "Associate Technical Services Engineer, Cloud",
    "company": "MongoDB",
-   "location": "Bengaluru",
+   "location": "Gurugram",
    "level": "1-3",
    "role": "DevOps / Cloud",
-   "posted": "2026-12-23T07:54:36-05:00",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8511249"
+   "posted": "2026-12-23T07:39:22-05:00",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8511228"
   }
  ]
 }
