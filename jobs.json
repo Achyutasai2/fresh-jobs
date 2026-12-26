@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T17:49:45.810748+00:00",
+ "updated": "2026-12-26T20:47:04.198698+00:00",
  "roles": [
   "Backend Developer",
   "Business Analyst",
@@ -26,6 +26,42 @@
   "Other"
  ],
  "jobs": [
+  {
+   "title": "Technical Field Executive",
+   "company": "Happiest Resume",
+   "location": "Vijayawada, Krishna",
+   "level": "1-3",
+   "role": "Operations",
+   "posted": "2026-12-27T01:06:48+00:00",
+   "url": "https://www.adzuna.in/details/6022076082?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Paan Makers",
+   "company": "Happiest Resume",
+   "location": "India",
+   "level": "fresher",
+   "role": "Other",
+   "posted": "2026-12-27T01:06:47+00:00",
+   "url": "https://www.adzuna.in/details/6022076074?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Warehouse Supervisor",
+   "company": "Happiest Resume",
+   "location": "Aurangabad, Maharashtra",
+   "level": "1-3",
+   "role": "Operations",
+   "posted": "2026-12-27T01:05:27+00:00",
+   "url": "https://www.adzuna.in/details/6022075908?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Email Marketing Executive",
+   "company": "YO HR Consultancy",
+   "location": "Depalpur, Indore",
+   "level": "1-3",
+   "role": "Marketing",
+   "posted": "2026-12-27T00:34:19+00:00",
+   "url": "https://www.adzuna.in/details/6022073405?utm_medium=api&utm_source=da69fc04"
+  },
   {
    "title": "Custom Software Engineer",
    "company": "Accenture",
