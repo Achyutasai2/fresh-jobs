@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:59:00.845657+00:00",
+ "updated": "2026-12-27T23:42:30.631535+00:00",
  "roles": [
   "Backend Developer",
   "Business Analyst",
@@ -26,6 +26,15 @@
   "Other"
  ],
  "jobs": [
+  {
+   "title": "Backend Developer (Fresher)",
+   "company": "MailerMen",
+   "location": "Ahmedabad, Gujarat",
+   "level": "fresher",
+   "role": "Backend Developer",
+   "posted": "2026-12-28T02:31:22+00:00",
+   "url": "https://www.adzuna.in/details/6022977538?utm_medium=api&utm_source=da69fc04"
+  },
   {
    "title": "Intern - Event Mgt & Wedding Planning",
    "company": "The Global Design Co.",
@@ -223,6 +232,15 @@
    "role": "Software Developer",
    "posted": "2026-12-27T15:21:24+00:00",
    "url": "https://www.adzuna.in/details/6022626629?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Field Sales Executive with ITI background Urgently Required at Gurgaon",
+   "company": "EducoHire",
+   "location": "Mini Sectt., Gurgaon",
+   "level": "1-3",
+   "role": "Sales",
+   "posted": "2026-12-27T15:05:49+00:00",
+   "url": "https://www.adzuna.in/details/6022623188?utm_medium=api&utm_source=da69fc04"
   },
   {
    "title": "Commis - Asian",
@@ -549,24 +567,6 @@
    "url": "https://www.adzuna.in/details/6021981259?utm_medium=api&utm_source=da69fc04"
   },
   {
-   "title": "Data Eng, Mgmt & Governance Associate",
-   "company": "Accenture",
-   "location": "India",
-   "level": "1-3",
-   "role": "Other",
-   "posted": "2026-12-26T22:33:41+00:00",
-   "url": "https://www.adzuna.in/details/6021981068?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Associate Engineer | On-Site, Bangalore.",
-   "company": "Optiv",
-   "location": "Bangalore, Karnataka",
-   "level": "1-3",
-   "role": "Software Developer",
-   "posted": "2026-12-26T22:33:36+00:00",
-   "url": "https://www.adzuna.in/details/6021980928?utm_medium=api&utm_source=da69fc04"
-  },
-  {
    "title": "Business Analyst Trainee - 2027",
    "company": "Dextra Labs",
    "location": "Noida, Ghaziabad",
@@ -684,15 +684,6 @@
    "url": "https://www.adzuna.in/details/6021900118?utm_medium=api&utm_source=da69fc04"
   },
   {
-   "title": "CA Fresher \u2013 Accounting & Reporting \u2013 Tiruchirappalli",
-   "company": "Sisco Jobs",
-   "location": "Srirangam, Tiruchirappalli",
-   "level": "fresher",
-   "role": "Finance / Accounts",
-   "posted": "2026-12-26T19:07:16+00:00",
-   "url": "https://www.adzuna.in/details/6021898687?utm_medium=api&utm_source=da69fc04"
-  },
-  {
    "title": "Junior Mechanical Engineer (Fresher) \u2013 Chennai",
    "company": "Sisco Jobs",
    "location": "Vadapalani, Chennai",
@@ -700,6 +691,15 @@
    "role": "Software Developer",
    "posted": "2026-12-26T19:07:16+00:00",
    "url": "https://www.adzuna.in/details/6021898682?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "CA Fresher \u2013 Accounting & Reporting \u2013 Tiruchirappalli",
+   "company": "Sisco Jobs",
+   "location": "Srirangam, Tiruchirappalli",
+   "level": "fresher",
+   "role": "Finance / Accounts",
+   "posted": "2026-12-26T19:07:16+00:00",
+   "url": "https://www.adzuna.in/details/6021898687?utm_medium=api&utm_source=da69fc04"
   },
   {
    "title": "Field Sales Executive",
