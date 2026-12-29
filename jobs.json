@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:30:32.786692+00:00",
+ "updated": "2026-12-29T23:26:42.752135+00:00",
  "roles": [
   "Backend Developer",
   "Business Analyst",
@@ -26,6 +26,15 @@
   "Other"
  ],
  "jobs": [
+  {
+   "title": "HR Associate - Operations & Recruitment",
+   "company": "FyerX",
+   "location": "Bangalore, Karnataka",
+   "level": "1-3",
+   "role": "HR / Recruitment",
+   "posted": "2026-12-30T03:11:01+00:00",
+   "url": "https://www.adzuna.in/details/6024793679?utm_medium=api&utm_source=da69fc04"
+  },
   {
    "title": "Workflow Configuration Analyst",
    "company": "Neolytix",
@@ -522,13 +531,13 @@
    "url": "https://www.adzuna.in/details/6024473607?utm_medium=api&utm_source=da69fc04"
   },
   {
-   "title": "Business Operations Associate",
-   "company": "SPARK+ Academia",
-   "location": "Mapusa, North Goa",
-   "level": "1-3",
-   "role": "Operations",
+   "title": "Recruiter Intern",
+   "company": "EdRoy Consigliere",
+   "location": "Richmond Town, Bangalore",
+   "level": "fresher",
+   "role": "HR / Recruitment",
    "posted": "2026-12-29T17:07:37+00:00",
-   "url": "https://www.adzuna.in/details/6024449467?utm_medium=api&utm_source=da69fc04"
+   "url": "https://www.adzuna.in/details/6024449466?utm_medium=api&utm_source=da69fc04"
   },
   {
    "title": "Digital Marketing Executive",
@@ -540,13 +549,13 @@
    "url": "https://www.adzuna.in/details/6024449451?utm_medium=api&utm_source=da69fc04"
   },
   {
-   "title": "Recruiter Intern",
-   "company": "EdRoy Consigliere",
-   "location": "Richmond Town, Bangalore",
-   "level": "fresher",
-   "role": "HR / Recruitment",
+   "title": "Business Operations Associate",
+   "company": "SPARK+ Academia",
+   "location": "Mapusa, North Goa",
+   "level": "1-3",
+   "role": "Operations",
    "posted": "2026-12-29T17:07:37+00:00",
-   "url": "https://www.adzuna.in/details/6024449466?utm_medium=api&utm_source=da69fc04"
+   "url": "https://www.adzuna.in/details/6024449467?utm_medium=api&utm_source=da69fc04"
   },
   {
    "title": "Sales and Business Development Intern",
@@ -558,6 +567,15 @@
    "url": "https://www.adzuna.in/details/6024449465?utm_medium=api&utm_source=da69fc04"
   },
   {
+   "title": "Accounts Executive",
+   "company": "CityGreens",
+   "location": "Padmanabhnagar, Bangalore",
+   "level": "1-3",
+   "role": "Finance / Accounts",
+   "posted": "2026-12-29T17:07:37+00:00",
+   "url": "https://www.adzuna.in/details/6024449452?utm_medium=api&utm_source=da69fc04"
+  },
+  {
    "title": "AI/ML Engineer",
    "company": "EdRoy Consigliere",
    "location": "Hussainialam, Hyderabad",
@@ -567,13 +585,13 @@
    "url": "https://www.adzuna.in/details/6024449464?utm_medium=api&utm_source=da69fc04"
   },
   {
-   "title": "Accounts Executive",
-   "company": "CityGreens",
-   "location": "Padmanabhnagar, Bangalore",
+   "title": "Digital Marketing Executive",
+   "company": "PinnacleQM",
+   "location": "Motera, Ahmedabad",
    "level": "1-3",
-   "role": "Finance / Accounts",
-   "posted": "2026-12-29T17:07:37+00:00",
-   "url": "https://www.adzuna.in/details/6024449452?utm_medium=api&utm_source=da69fc04"
+   "role": "Marketing",
+   "posted": "2026-12-29T17:07:10+00:00",
+   "url": "https://www.adzuna.in/details/6024449395?utm_medium=api&utm_source=da69fc04"
   },
   {
    "title": "Structural Drafter",
@@ -592,15 +610,6 @@
    "role": "Operations",
    "posted": "2026-12-29T16:44:51+00:00",
    "url": "https://www.adzuna.in/details/6024435634?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "C++ Software Developer",
-   "company": "Weekday AI",
-   "location": "India",
-   "level": "1-3",
-   "role": "Software Developer",
-   "posted": "2026-12-29T16:44:51+00:00",
-   "url": "https://www.adzuna.in/details/6024435627?utm_medium=api&utm_source=da69fc04"
   },
   {
    "title": "Administrative Associate",
@@ -939,7 +948,7 @@
    "title": "Benefits Administration Services Associate I",
    "company": "Conduent Business Services India LLP",
    "location": "Visakhapatnam, Andhra Pradesh",
-   "level": "fresher",
+   "level": "1-3",
    "role": "Operations",
    "posted": "2026-12-28T20:15:20+00:00",
    "url": "https://www.adzuna.in/details/6023655977?utm_medium=api&utm_source=da69fc04"
