@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:50:11.209848+00:00",
+ "updated": "2026-12-31T23:26:23.153250+00:00",
  "roles": [
   "Backend Developer",
   "Business Analyst",
@@ -26,6 +26,33 @@
   "Other"
  ],
  "jobs": [
+  {
+   "title": "Sales Executive / ASM",
+   "company": "Happiest Resume",
+   "location": "Ahmedabad, Gujarat",
+   "level": "1-3",
+   "role": "Sales",
+   "posted": "2027-01-01T01:05:35+00:00",
+   "url": "https://www.adzuna.in/details/6026819372?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Delivery Boy",
+   "company": "Happiest Resume",
+   "location": "Jabalpur, Madhya Pradesh",
+   "level": "fresher",
+   "role": "Other",
+   "posted": "2027-01-01T01:05:05+00:00",
+   "url": "https://www.adzuna.in/details/6026819273?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Machine Operator / Production Operatore",
+   "company": "Happiest Resume",
+   "location": "Bhiwandi, Thane",
+   "level": "1-3",
+   "role": "Other",
+   "posted": "2027-01-01T01:05:05+00:00",
+   "url": "https://www.adzuna.in/details/6026819274?utm_medium=api&utm_source=da69fc04"
+  },
   {
    "title": "Junior Software Development Engineer in Test, Retail Engineering - IS&T",
    "company": "Apple",
@@ -549,6 +576,51 @@
    "url": "https://www.adzuna.in/details/6026530122?utm_medium=api&utm_source=da69fc04"
   },
   {
+   "title": "Sous Chef-Junior",
+   "company": "Marriott",
+   "location": "Lucknow, Uttar Pradesh",
+   "level": "fresher",
+   "role": "Other",
+   "posted": "2026-12-31T12:56:45+00:00",
+   "url": "https://www.adzuna.in/details/6026247940?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Assistant Front Desk Manager",
+   "company": "Marriott",
+   "location": "Gurgaon, Haryana",
+   "level": "fresher",
+   "role": "Other",
+   "posted": "2026-12-31T12:56:45+00:00",
+   "url": "https://www.adzuna.in/details/6026247866?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Associate Advanced Analytics Analyst",
+   "company": "MiniMed",
+   "location": "Pune, Maharashtra",
+   "level": "1-3",
+   "role": "Data Analyst",
+   "posted": "2026-12-31T12:55:41+00:00",
+   "url": "https://www.adzuna.in/details/6026247321?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "INTL- INDIA- Operations Engineer",
+   "company": "Insight Global",
+   "location": "Hyderabad, Telangana",
+   "level": "fresher",
+   "role": "Operations",
+   "posted": "2026-12-31T12:55:31+00:00",
+   "url": "https://www.adzuna.in/details/6026247223?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Benefits Administration Services Associate I",
+   "company": "Conduent",
+   "location": "Visakhapatnam, Andhra Pradesh",
+   "level": "1-3",
+   "role": "Operations",
+   "posted": "2026-12-31T12:54:22+00:00",
+   "url": "https://www.adzuna.in/details/6026246234?utm_medium=api&utm_source=da69fc04"
+  },
+  {
    "title": "Fund Accounting Analyst",
    "company": "Citigroup",
    "location": "Pune, Maharashtra",
@@ -556,6 +628,24 @@
    "role": "Finance / Accounts",
    "posted": "2026-12-31T12:54:14+00:00",
    "url": "https://www.adzuna.in/details/6026245835?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Billing Merchant Dispute Analyst",
+   "company": "Citigroup",
+   "location": "Pune, Maharashtra",
+   "level": "fresher",
+   "role": "Business Analyst",
+   "posted": "2026-12-31T12:54:14+00:00",
+   "url": "https://www.adzuna.in/details/6026245840?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Retail Banking Operations - Financial Servicing & Accounting",
+   "company": "Citigroup",
+   "location": "Pune, Maharashtra",
+   "level": "fresher",
+   "role": "Finance / Accounts",
+   "posted": "2026-12-31T12:54:12+00:00",
+   "url": "https://www.adzuna.in/details/6026245813?utm_medium=api&utm_source=da69fc04"
   },
   {
    "title": "Hr Recruiter",
@@ -684,15 +774,6 @@
    "url": "https://www.adzuna.in/details/6025898068?utm_medium=api&utm_source=da69fc04"
   },
   {
-   "title": "Associate Advanced Analytics Analyst",
-   "company": "MiniMed",
-   "location": "Pune, Maharashtra",
-   "level": "1-3",
-   "role": "Data Analyst",
-   "posted": "2026-12-31T02:35:53+00:00",
-   "url": "https://www.adzuna.in/details/6025897982?utm_medium=api&utm_source=da69fc04"
-  },
-  {
    "title": "Transport Executive",
    "company": "JLL",
    "location": "Bangalore, Karnataka",
@@ -754,15 +835,6 @@
    "role": "Finance / Accounts",
    "posted": "2026-12-30T22:38:51+00:00",
    "url": "https://www.adzuna.in/details/6025801770?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Benefits Administration Services Associate I",
-   "company": "Conduent",
-   "location": "Visakhapatnam, Andhra Pradesh",
-   "level": "fresher",
-   "role": "Operations",
-   "posted": "2026-12-30T22:32:55+00:00",
-   "url": "https://www.adzuna.in/details/6025796750?utm_medium=api&utm_source=da69fc04"
   },
   {
    "title": "Assistant Manager Banquets",
@@ -945,15 +1017,6 @@
    "url": "https://www.adzuna.in/details/6025235334?utm_medium=api&utm_source=da69fc04"
   },
   {
-   "title": "Assistant Manager Banquets",
-   "company": "Marriott",
-   "location": "Goa, India",
-   "level": "fresher",
-   "role": "Other",
-   "posted": "2026-12-30T12:56:24+00:00",
-   "url": "https://www.adzuna.in/details/6025233892?utm_medium=api&utm_source=da69fc04"
-  },
-  {
    "title": "Assistant Manager - Housekeeping",
    "company": "Marriott",
    "location": "New Delhi, Delhi",
@@ -961,6 +1024,15 @@
    "role": "Other",
    "posted": "2026-12-30T12:56:24+00:00",
    "url": "https://www.adzuna.in/details/6025233915?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Assistant Manager Banquets",
+   "company": "Marriott",
+   "location": "Goa, India",
+   "level": "fresher",
+   "role": "Other",
+   "posted": "2026-12-30T12:56:24+00:00",
+   "url": "https://www.adzuna.in/details/6025233892?utm_medium=api&utm_source=da69fc04"
   },
   {
    "title": "L1 - MS Engineer - MCNI",
@@ -1069,42 +1141,6 @@
    "role": "HR / Recruitment",
    "posted": "2026-12-30T09:57:21+00:00",
    "url": "https://www.adzuna.in/details/6025056539?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Consultant Cornea Surgeon",
-   "company": "Medico Hub",
-   "location": "Kolkata, West Bengal",
-   "level": "fresher",
-   "role": "Business Analyst",
-   "posted": "2026-12-30T09:57:07+00:00",
-   "url": "https://www.adzuna.in/details/6025055645?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Accounts Manager \u2013 CA Qualified (Fresher & Experienced)",
-   "company": "Majestic Basmati Rice Pvt.Ltd",
-   "location": "Bhopal, Madhya Pradesh",
-   "level": "fresher",
-   "role": "Finance / Accounts",
-   "posted": "2026-12-30T09:57:07+00:00",
-   "url": "https://www.adzuna.in/details/6025055642?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Mapping Analyst | Freshers",
-   "company": "SimForge",
-   "location": "Panaji, North Goa",
-   "level": "fresher",
-   "role": "Business Analyst",
-   "posted": "2026-12-30T09:57:07+00:00",
-   "url": "https://www.adzuna.in/details/6025055689?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Marketing & Brand Development Intern | WFH",
-   "company": "BrainyBuzz Digital",
-   "location": "India",
-   "level": "fresher",
-   "role": "Marketing",
-   "posted": "2026-12-30T09:57:07+00:00",
-   "url": "https://www.adzuna.in/details/6025055671?utm_medium=api&utm_source=da69fc04"
   },
   {
    "title": "Implementation Engineer, SecOps (Exposure Management)",
