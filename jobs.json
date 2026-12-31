@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:26:23.153250+00:00",
+ "updated": "2026-12-31T23:52:33.771048+00:00",
  "roles": [
   "Backend Developer",
   "Business Analyst",
@@ -26,6 +26,15 @@
   "Other"
  ],
  "jobs": [
+  {
+   "title": "Interior Designer",
+   "company": "Shapez N Designs / The plank",
+   "location": "Sri Ayyappa Nagar, Chennai",
+   "level": "1-3",
+   "role": "Design / Creative",
+   "posted": "2027-01-01T05:11:43+00:00",
+   "url": "https://www.adzuna.in/details/6026980059?utm_medium=api&utm_source=da69fc04"
+  },
   {
    "title": "Sales Executive / ASM",
    "company": "Happiest Resume",
@@ -495,15 +504,6 @@
    "url": "https://www.adzuna.in/details/6026635065?utm_medium=api&utm_source=da69fc04"
   },
   {
-   "title": "Customer Service Associate",
-   "company": "American Express",
-   "location": "India",
-   "level": "1-3",
-   "role": "Customer Support",
-   "posted": "2026-12-31T22:19:19+00:00",
-   "url": "https://www.adzuna.in/details/6026634511?utm_medium=api&utm_source=da69fc04"
-  },
-  {
    "title": "Mechanical Sales Engineer (Sales - Technical)",
    "company": "Kaapro Management Solutions",
    "location": "Mumbai, Maharashtra",
@@ -538,6 +538,15 @@
    "role": "Other",
    "posted": "2026-12-31T19:11:10+00:00",
    "url": "https://www.adzuna.in/details/6026573006?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Air Ticketing / Ground Staff / Cabin Crew",
+   "company": "Fronix Services",
+   "location": "Trivandrum, Thiruvananthapuram",
+   "level": "fresher",
+   "role": "Other",
+   "posted": "2026-12-31T19:11:10+00:00",
+   "url": "https://www.adzuna.in/details/6026572999?utm_medium=api&utm_source=da69fc04"
   },
   {
    "title": "Virtual Assistant",
@@ -1123,15 +1132,6 @@
    "role": "Business Analyst",
    "posted": "2026-12-30T09:57:22+00:00",
    "url": "https://www.adzuna.in/details/6025056669?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "CA Fresher",
-   "company": "Infosys Limited",
-   "location": "Bangalore, Karnataka",
-   "level": "fresher",
-   "role": "Finance / Accounts",
-   "posted": "2026-12-30T09:57:21+00:00",
-   "url": "https://www.adzuna.in/details/6025056559?utm_medium=api&utm_source=da69fc04"
   },
   {
    "title": "Opening for freshers in professional HR career",
