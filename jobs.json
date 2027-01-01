@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:36:08.395017+00:00",
+ "updated": "2027-01-01T15:44:15.934890+00:00",
  "roles": [
   "Backend Developer",
   "Business Analyst",
@@ -26,6 +26,105 @@
   "Other"
  ],
  "jobs": [
+  {
+   "title": "Associate - Accounts Payable(US Shifts) - Mumbai 5 days WFO (B.com/BBA/BAF - Freshers Only)",
+   "company": "WNS Global Services",
+   "location": "Mumbai, Maharashtra",
+   "level": "fresher",
+   "role": "Finance / Accounts",
+   "posted": "2027-01-01T19:42:48+00:00",
+   "url": "https://www.adzuna.in/details/6028149420?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Chat Customer Service Representative - Solapur Campus",
+   "company": "TTEC",
+   "location": "Ahmedabad, Gujarat",
+   "level": "fresher",
+   "role": "Customer Support",
+   "posted": "2027-01-01T18:29:24+00:00",
+   "url": "https://www.adzuna.in/details/6027970675?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Technical Services Intern",
+   "company": "Kaleris",
+   "location": "Chennai, Tamil Nadu",
+   "level": "fresher",
+   "role": "Other",
+   "posted": "2027-01-01T18:29:23+00:00",
+   "url": "https://www.adzuna.in/details/6027970653?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "PMO \u2013 CI and Process Optimization Specialist (Junior) - Finance Operations",
+   "company": "NielsenIQ",
+   "location": "Pune, Maharashtra",
+   "level": "1-3",
+   "role": "Finance / Accounts",
+   "posted": "2027-01-01T18:28:47+00:00",
+   "url": "https://www.adzuna.in/details/6027969721?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Junior Technology Support Engineer",
+   "company": "NielsenIQ",
+   "location": "Pune, Maharashtra",
+   "level": "1-3",
+   "role": "Customer Support",
+   "posted": "2027-01-01T18:28:47+00:00",
+   "url": "https://www.adzuna.in/details/6027969693?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Mobile Engineer",
+   "company": "Weekday AI",
+   "location": "Bangalore, Karnataka",
+   "level": "1-3",
+   "role": "Mobile Developer",
+   "posted": "2027-01-01T18:28:46+00:00",
+   "url": "https://www.adzuna.in/details/6027969541?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "AI Engineer",
+   "company": "Weekday AI",
+   "location": "Delhi, India",
+   "level": "1-3",
+   "role": "Data Science / AI-ML",
+   "posted": "2027-01-01T18:28:46+00:00",
+   "url": "https://www.adzuna.in/details/6027969533?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Weekday AI",
+   "location": "India",
+   "level": "1-3",
+   "role": "Data Engineer",
+   "posted": "2027-01-01T16:53:12+00:00",
+   "url": "https://www.adzuna.in/details/6027828146?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Tally Accountant",
+   "company": "TalentMark Academy Placement Department",
+   "location": "Depalpur, Indore",
+   "level": "1-3",
+   "role": "Finance / Accounts",
+   "posted": "2027-01-01T15:10:50+00:00",
+   "url": "https://www.adzuna.in/details/6027701616?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Forward Deployed Engineer",
+   "company": "Weekday AI",
+   "location": "India",
+   "level": "1-3",
+   "role": "Software Developer",
+   "posted": "2027-01-01T13:52:51+00:00",
+   "url": "https://www.adzuna.in/details/6027581805?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Assistant Housekeeping Manager",
+   "company": "Marriott",
+   "location": "Mumbai, Maharashtra",
+   "level": "fresher",
+   "role": "Other",
+   "posted": "2027-01-01T12:56:40+00:00",
+   "url": "https://www.adzuna.in/details/6027406641?utm_medium=api&utm_source=da69fc04"
+  },
   {
    "title": "Core Finance Expert",
    "company": "People Prime Worldwide Private Limited",
@@ -241,24 +340,6 @@
    "role": "Software Developer",
    "posted": "2027-01-01T07:42:24+00:00",
    "url": "https://www.adzuna.in/details/6027066420?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Junior Technology Support Engineer",
-   "company": "NielsenIQ",
-   "location": "Pune, Maharashtra",
-   "level": "1-3",
-   "role": "Customer Support",
-   "posted": "2027-01-01T07:42:24+00:00",
-   "url": "https://www.adzuna.in/details/6027066356?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "PMO \u2013 CI and Process Optimization Specialist (Junior) - Finance Operations",
-   "company": "NielsenIQ",
-   "location": "Pune, Maharashtra",
-   "level": "1-3",
-   "role": "Finance / Accounts",
-   "posted": "2027-01-01T07:42:24+00:00",
-   "url": "https://www.adzuna.in/details/6027066350?utm_medium=api&utm_source=da69fc04"
   },
   {
    "title": "Admin Executive",
@@ -513,24 +594,6 @@
    "url": "https://www.adzuna.in/details/6026648709?utm_medium=api&utm_source=da69fc04"
   },
   {
-   "title": "Business Advisory Associate",
-   "company": "Accenture",
-   "location": "India",
-   "level": "1-3",
-   "role": "Other",
-   "posted": "2026-12-31T22:28:14+00:00",
-   "url": "https://www.adzuna.in/details/6026648518?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Capital Markets Services Associate",
-   "company": "Accenture",
-   "location": "India",
-   "level": "1-3",
-   "role": "Other",
-   "posted": "2026-12-31T22:28:05+00:00",
-   "url": "https://www.adzuna.in/details/6026648259?utm_medium=api&utm_source=da69fc04"
-  },
-  {
    "title": "Botanical Officer / Assistant Botanist",
    "company": "Cheran Group of Institutions",
    "location": "Coimbatore, Tamil Nadu",
@@ -540,15 +603,6 @@
    "url": "https://www.adzuna.in/details/6026647952?utm_medium=api&utm_source=da69fc04"
   },
   {
-   "title": "Packaged/SaaS Application Engineer",
-   "company": "Accenture",
-   "location": "India",
-   "level": "1-3",
-   "role": "Software Developer",
-   "posted": "2026-12-31T22:27:45+00:00",
-   "url": "https://www.adzuna.in/details/6026647676?utm_medium=api&utm_source=da69fc04"
-  },
-  {
    "title": "Workflow Configuration Analyst",
    "company": "Neolytix",
    "location": "India",
@@ -556,87 +610,6 @@
    "role": "Business Analyst",
    "posted": "2026-12-31T22:27:17+00:00",
    "url": "https://www.adzuna.in/details/6026646798?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Executive - (Offshore accounting)",
-   "company": "RECEX",
-   "location": "Mumbai, Maharashtra",
-   "level": "1-3",
-   "role": "Finance / Accounts",
-   "posted": "2026-12-31T22:27:04+00:00",
-   "url": "https://www.adzuna.in/details/6026646577?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Order to Cash Operations Associate",
-   "company": "Accenture",
-   "location": "India",
-   "level": "1-3",
-   "role": "Operations",
-   "posted": "2026-12-31T22:27:01+00:00",
-   "url": "https://www.adzuna.in/details/6026646544?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "HR Service Delivery Associate",
-   "company": "Accenture",
-   "location": "India",
-   "level": "1-3",
-   "role": "HR / Recruitment",
-   "posted": "2026-12-31T22:27:00+00:00",
-   "url": "https://www.adzuna.in/details/6026646542?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Measurement and Reporting Associate",
-   "company": "Accenture",
-   "location": "India",
-   "level": "1-3",
-   "role": "Other",
-   "posted": "2026-12-31T22:26:47+00:00",
-   "url": "https://www.adzuna.in/details/6026646322?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Associate Technical Publication Engineer",
-   "company": "Welocalize",
-   "location": "Gurgaon, Haryana",
-   "level": "1-3",
-   "role": "Software Developer",
-   "posted": "2026-12-31T22:26:44+00:00",
-   "url": "https://www.adzuna.in/details/6026646265?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Digital Marketing - Pune",
-   "company": "Kaapro Management Solutions",
-   "location": "Pune, Maharashtra",
-   "level": "1-3",
-   "role": "Marketing",
-   "posted": "2026-12-31T22:26:35+00:00",
-   "url": "https://www.adzuna.in/details/6026645961?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Order to Cash Operations New Associate",
-   "company": "Accenture",
-   "location": "India",
-   "level": "fresher",
-   "role": "Operations",
-   "posted": "2026-12-31T22:25:59+00:00",
-   "url": "https://www.adzuna.in/details/6026644329?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Procure to Pay Operations New Associate",
-   "company": "Accenture",
-   "location": "India",
-   "level": "fresher",
-   "role": "Operations",
-   "posted": "2026-12-31T22:25:36+00:00",
-   "url": "https://www.adzuna.in/details/6026643566?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Insurance Operations Associate",
-   "company": "Accenture",
-   "location": "India",
-   "level": "1-3",
-   "role": "Operations",
-   "posted": "2026-12-31T22:24:36+00:00",
-   "url": "https://www.adzuna.in/details/6026642144?utm_medium=api&utm_source=da69fc04"
   },
   {
    "title": "Forestry Officer / Assistant Forester",
@@ -686,11 +659,11 @@
   {
    "title": "Air Ticketing / Ground Staff / Cabin Crew",
    "company": "Fronix Services",
-   "location": "Trivandrum, Thiruvananthapuram",
+   "location": "Kasturibai Nagar, Chennai",
    "level": "fresher",
    "role": "Other",
    "posted": "2026-12-31T19:11:10+00:00",
-   "url": "https://www.adzuna.in/details/6026572999?utm_medium=api&utm_source=da69fc04"
+   "url": "https://www.adzuna.in/details/6026573013?utm_medium=api&utm_source=da69fc04"
   },
   {
    "title": "Urgent Job Opening For Air-Hostess & Airport Management",
