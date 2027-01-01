@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T06:35:12.507204+00:00",
+ "updated": "2027-01-01T07:36:08.395017+00:00",
  "roles": [
   "Backend Developer",
   "Business Analyst",
@@ -81,15 +81,6 @@
    "url": "https://www.adzuna.in/details/6027143130?utm_medium=api&utm_source=da69fc04"
   },
   {
-   "title": "Associate Data Analyst",
-   "company": "TalentPro India HR Private Limited",
-   "location": "Chennai, Tamil Nadu",
-   "level": "1-3",
-   "role": "Data Analyst",
-   "posted": "2027-01-01T09:55:44+00:00",
-   "url": "https://www.adzuna.in/details/6027143131?utm_medium=api&utm_source=da69fc04"
-  },
-  {
    "title": "SAP PO / CPI Consultant",
    "company": "TalentPro India HR Private Limited",
    "location": "Kanchipuram, Tamil Nadu",
@@ -106,6 +97,24 @@
    "role": "Customer Support",
    "posted": "2027-01-01T09:55:44+00:00",
    "url": "https://www.adzuna.in/details/6027143128?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Associate Data Analyst",
+   "company": "TalentPro India HR Private Limited",
+   "location": "Chennai, Tamil Nadu",
+   "level": "1-3",
+   "role": "Data Analyst",
+   "posted": "2027-01-01T09:55:44+00:00",
+   "url": "https://www.adzuna.in/details/6027143131?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Field Sales Intern",
+   "company": "Delaplex",
+   "location": "Hyderabad, Telangana",
+   "level": "fresher",
+   "role": "Sales",
+   "posted": "2027-01-01T09:55:09+00:00",
+   "url": "https://www.adzuna.in/details/6027141839?utm_medium=api&utm_source=da69fc04"
   },
   {
    "title": "Sales Associate (Global Student Accommodation)",
@@ -135,15 +144,6 @@
    "url": "https://www.adzuna.in/details/6027141856?utm_medium=api&utm_source=da69fc04"
   },
   {
-   "title": "Field Sales Intern",
-   "company": "Delaplex",
-   "location": "Hyderabad, Telangana",
-   "level": "fresher",
-   "role": "Sales",
-   "posted": "2027-01-01T09:55:09+00:00",
-   "url": "https://www.adzuna.in/details/6027141839?utm_medium=api&utm_source=da69fc04"
-  },
-  {
    "title": "JUNIOR RECRUITER (TARGET BASED)",
    "company": "Mindtel",
    "location": "India",
@@ -171,24 +171,6 @@
    "url": "https://www.adzuna.in/details/6027141855?utm_medium=api&utm_source=da69fc04"
   },
   {
-   "title": "AutoCAD Draughtsman - Mumbai",
-   "company": "SyncUp",
-   "location": "Mumbai, Maharashtra",
-   "level": "1-3",
-   "role": "Design / Creative",
-   "posted": "2027-01-01T09:55:09+00:00",
-   "url": "https://www.adzuna.in/details/6027141791?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Social Media Marketer (Upto 25K)",
-   "company": "Globelance",
-   "location": "Mumbai, Maharashtra",
-   "level": "1-3",
-   "role": "Marketing",
-   "posted": "2027-01-01T09:55:09+00:00",
-   "url": "https://www.adzuna.in/details/6027141785?utm_medium=api&utm_source=da69fc04"
-  },
-  {
    "title": "Study abroad counsellor",
    "company": "Neuraleap Technologies Group",
    "location": "India",
@@ -214,6 +196,24 @@
    "role": "Operations",
    "posted": "2027-01-01T09:55:09+00:00",
    "url": "https://www.adzuna.in/details/6027141847?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "AutoCAD Draughtsman - Mumbai",
+   "company": "SyncUp",
+   "location": "Mumbai, Maharashtra",
+   "level": "1-3",
+   "role": "Design / Creative",
+   "posted": "2027-01-01T09:55:09+00:00",
+   "url": "https://www.adzuna.in/details/6027141791?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Social Media Marketer (Upto 25K)",
+   "company": "Globelance",
+   "location": "Mumbai, Maharashtra",
+   "level": "1-3",
+   "role": "Marketing",
+   "posted": "2027-01-01T09:55:09+00:00",
+   "url": "https://www.adzuna.in/details/6027141785?utm_medium=api&utm_source=da69fc04"
   },
   {
    "title": "Staff Nurse / Nursing Assistants - (Male / Female)",
@@ -639,15 +639,6 @@
    "url": "https://www.adzuna.in/details/6026642144?utm_medium=api&utm_source=da69fc04"
   },
   {
-   "title": "Procurement Practice Associate",
-   "company": "Accenture",
-   "location": "India",
-   "level": "1-3",
-   "role": "Operations",
-   "posted": "2026-12-31T22:24:22+00:00",
-   "url": "https://www.adzuna.in/details/6026641791?utm_medium=api&utm_source=da69fc04"
-  },
-  {
    "title": "Forestry Officer / Assistant Forester",
    "company": "Cheran Group of Institutions",
    "location": "Coimbatore, Tamil Nadu",
@@ -810,15 +801,6 @@
    "url": "https://www.adzuna.in/details/6026247866?utm_medium=api&utm_source=da69fc04"
   },
   {
-   "title": "Associate Advanced Analytics Analyst",
-   "company": "MiniMed",
-   "location": "Pune, Maharashtra",
-   "level": "1-3",
-   "role": "Data Analyst",
-   "posted": "2026-12-31T12:55:41+00:00",
-   "url": "https://www.adzuna.in/details/6026247321?utm_medium=api&utm_source=da69fc04"
-  },
-  {
    "title": "INTL- INDIA- Operations Engineer",
    "company": "Insight Global",
    "location": "Hyderabad, Telangana",
@@ -979,6 +961,15 @@
    "role": "Software Developer",
    "posted": "2026-12-31T02:35:54+00:00",
    "url": "https://www.adzuna.in/details/6025898068?utm_medium=api&utm_source=da69fc04"
+  },
+  {
+   "title": "Associate Advanced Analytics Analyst",
+   "company": "MiniMed",
+   "location": "Pune, Maharashtra",
+   "level": "1-3",
+   "role": "Data Analyst",
+   "posted": "2026-12-31T02:35:53+00:00",
+   "url": "https://www.adzuna.in/details/6025897982?utm_medium=api&utm_source=da69fc04"
   },
   {
    "title": "Transport Executive",
