@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T07:01:25.585719+00:00",
+ "updated": "2027-01-02T11:18:41.614960+00:00",
  "roles": [
   "Backend Developer",
   "Business Analyst",
@@ -26,6 +26,15 @@
   "Other"
  ],
  "jobs": [
+  {
+   "title": "F&B Associate",
+   "company": "Marriott",
+   "location": "Mumbai, Maharashtra",
+   "level": "1-3",
+   "role": "Other",
+   "posted": "2027-01-02T12:57:14+00:00",
+   "url": "https://www.adzuna.in/details/6029155389?utm_medium=api&utm_source=da69fc04"
+  },
   {
    "title": "Business Development Associate (1-2 years)",
    "company": "crystal hues limited",
@@ -583,24 +592,6 @@
    "role": "Customer Support",
    "posted": "2027-01-01T22:24:04+00:00",
    "url": "https://www.adzuna.in/details/6028453753?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Advocacy Operations Associate",
-   "company": "Amazon",
-   "location": "India",
-   "level": "1-3",
-   "role": "Operations",
-   "posted": "2027-01-01T22:23:47+00:00",
-   "url": "https://www.adzuna.in/details/6028452073?utm_medium=api&utm_source=da69fc04"
-  },
-  {
-   "title": "Accounting Services Associate I",
-   "company": "Conduent",
-   "location": "Kochi, Ernakulam",
-   "level": "1-3",
-   "role": "Finance / Accounts",
-   "posted": "2027-01-01T22:23:40+00:00",
-   "url": "https://www.adzuna.in/details/6028451622?utm_medium=api&utm_source=da69fc04"
   },
   {
    "title": "Associate - Accounts Payable(US Shifts) - Mumbai 5 days WFO (B.com/BBA/BAF - Freshers Only)",
